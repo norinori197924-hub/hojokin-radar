@@ -113,7 +113,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-06-21",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDaTDMA1",
@@ -172,7 +172,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDaTFMA1",
@@ -231,7 +231,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDa47MAD",
@@ -16321,7 +16321,7 @@
     "category": null,
     "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY5GMAX",
     "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY5GMAX",
-    "status": "closing_soon",
+    "status": "closed",
     "detail_html": "<p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">2050年のカーボンニュートラル、2040年のエネルギーミックス達成に向けては、再生可能エネルギー（以下、「再エネ」という。）の最大限の導入・活用が必要不可欠である。2040年の電源構成は再エネ比率が４割～５割程度と設定されており、より一層の再エネ電源導入促進の観点から、需要家側に設置されている分散型エネルギーリソースを活用したディマンドリスポンス（DR）の普及拡大が求められている。こういったDRの担い手として、アグリゲーターの活躍が期待されている。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">このような状況を踏まえ、本事業では、まだDRに活用されていない既存リソースのIoT化を支援し、アグリ ゲーターが外部から遠隔監視・制御等が行えるようにすることで、電力需給ひっ迫時だけでなく再エネ出力 制御対策にも活用し、電力の安定供給及び再エネ設備の更なる導入加速に貢献する。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■応募資格</strong></p><p><strong style=\"color: rgb(0, 0, 0);\">（DRアグリゲーター）</strong></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">下記①～⑥の要件をすべて満たす事業者を、DRアグリゲーターとして、SIIは登録及び公表をする。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">①日本国内において事業活動を営んでいる法人であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">②補助事業者の事業を確実に遂行するために必要な経営基盤を有し、事業の継続性が認められる者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">③IoT化によって、需要家所有のリソースの状態を監視し、遠隔制御・制御指示等することが可能な者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">④本事業の実施及びその後の各種電力市場等への調整力等の供出に関して、法令、規程、エネルギー・リソース・アグリゲーション・ビジネスに関するサイバーセキュリティガイドライン、その他各種セキュリティガイドライン等に基づいた適切な対策等を実施できる者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">⑤需要家側に新たに導入するIoT化関連機器のうち、通信を行う設備において、JC-STAR★1を取得した機器を使用する者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">⑥経済産業省から補助金等停止措置又は指名停止措置が講じられていない者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">　※その他、公的資金の交付先として社会通念上適切と認められない者からの申請は認めない。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">⑦その他、公募要領P.13に記載するDRアグリゲーターの役割を全て責任をもって遂行できる者であること。</span></p><p><br></p><p><strong>（補助対象事業者）</strong></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">下記①～⑦の要件をすべて満たす事業者を、補助対象事業者（以下「補助事業者」という。）とする。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">①日本国内において事業活動を営んでいる法人であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">② 補助事業により導入する補助対象設備の所有者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\"> ※リース等により補助対象設備を導入する場合は、リース事業者と設備の使用者が共同で申請すること。通常のリース以外又はTPOモデル等での申請をする場合は事前にSIIに確認すること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">③補助事業を確実に遂行するために必要な経営基盤を有し、事業の継続性が認められる者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">④需要家所有の既存のリソースをIoT化し、DR契約をDRアグリゲーターと需要家間で締結ができる者であること。契約期間は少なくとも2028年3月31日まで（以下「DR対応期間」という。）継続すること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">　※DR契約については、公募要領P.13【2‐4.DR契約について】を参照。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">　※リース等により補助対象設備を導入する場合は、リース事業者はDRアグリゲーターと需要家間で補助対象設備を活用したDR契約が締結されることに同意できる者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">⑤④の実施状況等についての報告を国又はSIIが求めた際、DR対応期間中の実施状況をDRアグリゲーターが報告を行うことに同意できる者であること。また、DR対応期間終了後であっても、補助対象設備の処分制限期間中は善良なる管理者の注意をもって設備の維持、管理をし、補助対象設備の活用状況についてSIIから求めがあった場合や、活用状況に変更（売却や廃棄を含む）が必要な場合は事前にSIIに連絡をできる者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">⑥本事業の実施及びその後の各種電力市場等への調整力等の供出に関して、法令、規程、その他各種セキュリティガイドライン等に基づいた適切な対策等を実施できる者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">⑦経済産業省から補助金等停止措置又は指名停止措置が講じられていない者であること。</span></p><p><span style=\"font-size: 12.8px; color: rgb(0, 0, 0);\">　※その他、公的資金の交付先として社会通念上適切と認められない者からの申請は認めない。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p>dr_iot_shinsa@sii.or.jp</p>",
     "target_number_of_employees": "従業員数の制約なし",
     "request_reception_presence": "有",
@@ -16358,7 +16358,7 @@
     "category": null,
     "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZzQMAX",
     "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZzQMAX",
-    "status": "closing_soon",
+    "status": "closed",
     "detail_html": "<p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p>１．本事業は、再エネ水素ステーションの保守点検や、当該設備の高効率改修を支援することをもって、エネルギー起源二酸化炭素の排出抑制に資する</p><p>ことを目的とする。</p><p>２．事業の実施により、エネルギー起源二酸化炭素の排出量が確実に削減されることが重要です。このため応募申請においては、二酸化炭素排出削減量</p><p>について算出過程を含む根拠を明示していただきます。また、事業完了後の一定期間は削減量の実績を報告していただきます。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■基本的要件</strong></p><p>① 事業を行うための実績・能力・実施体制が構築されていること。</p><p>② 提案内藤に、事業内容・事業効果・経費内訳・資金計画等が明確な根拠に基づき示されていること。</p><p>③ 暴力団排除に関する誓約事項に誓約できること。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■対象事業</strong></p><p><strong>１．「保守」　地域再エネ水素ステーション保守点検事業</strong></p><p>環境省の地域再エネ水素ステーション導入事業によって整備された再エネ水素ステーションであり、原則として以下のア～ウの要件を満たす水素ステーションの保守点検事業を対象とします。</p><p>ア　当該水素ステーションから水素を供給するFCV等の年間予定走行距離等を達成すること。</p><p>イ　水素ステーションの付帯設備などを含めたシステム全体の消費電力量が再エネ発電設備の発電電力量を超過しないこと。なお超過が見込まれる場合は、以下の方法による対応を実施すること。</p><p>(a) 再エネ発電設備の増設（ただし、固定価格買取制度にて売電しないもの）</p><p>(b) 余剰電力がある既設再エネ発電設備の発電量を補填（ただし、固定価格買取制度にて売電していないもの）</p><p>(c) スコープ２ガイダンスに準拠した証書等（再エネ由来J-クレジット、グリーン電力証書、非化石証書）を使用し、超過見込み分購入</p><p>※(a)～(c)を併用することも可とする。</p><p>なお、購入にあたっては、購入したことがわかる証書の写しを原則として交付申請時に添付してください。</p><p>ウ　水素ステーション全体の消費電力量及び再エネ発電設備の発電量の実績を計測できること。</p><p>これらの電力量をはかることができる計器類が未設置の場合は、原則として交付申請時までに設置してください。</p><p>なお、設置に関する経費については対象経費とはなりません。</p><p><br></p><p>※水素ステーションの法定耐用年数をすでに迎えている又は今年度迎える施設は対象外</p><p><br></p><p><strong>２．「改修」　設備の高効率化改修事業</strong></p><p>環境省の地域再エネ水素ステーション導入事業によって整備された再エネ水素ステーションにおいて、エネルギー効率の向上に寄与する部品・部材（＝水素製造装置スタック関連経費）の交換及び交換を実施した設備を稼働させるのに必要な調整を行う事業を対象とします。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■対象要件</strong></p><p>水素を製造する際に要する電力の全相当分(※1)が太陽光発電や風力その他、地域の再生可能エネルギー由来の電力で賄われている水素ステーションの装置であること。</p><p>(※1）余剰電力がある既設再エネ発電設備の発電量を補填（ただし、固定価格買取制度にて売電していないもの）又はスコープ２ガイダンスに準拠した証明書等（再エネ由来J-クレジット、グリーン電力証書、非化石証書）を使用し、超過見込み分を購入することも可とする。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■補助事業対象者</strong></p><p>１．民間企業（リース・レンタル事業者を含む。）</p><p>２．地方公共団体</p><p>３．独立行政法人通則法（平成11年法律第103号）第2条第1項に規定する独立行政法人</p><p>４．地方独立行政法人法（平成15年法律第108号）第2条第1項に規定する地方独立行政法人</p><p>５．一般社団法人、一般財団法人、公益社団法人、公益財団法人</p><p>６．法律により直接設立された法人</p><p>７．その他環境大臣の承認を得て財団が適当と認める者</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■地理条件</strong></p><p>全国</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■申請時の依頼事項</strong></p><p><strong>　申請後は担当者様のメールアドレス確認のため応募アドレス　suiso_oubo■heco-hojo.jp に申請済である旨を記載した電子メールを送付いただきますようお願いいたします。</strong></p><p>※■は＠に置きかえてください。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p><strong>　＜メールアドレス＞　</strong><strong style=\"color: rgb(24, 24, 24);\">suiso_ask■heco-hojo.jp</strong></p><p><strong>　</strong>※■は＠に置きかえてください。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■参照URL</strong></p><p><strong style=\"color: rgb(0, 111, 173);\">　</strong><strong style=\"color: rgb(68, 68, 68);\">公益財団法人北海道環境財団　ホームページ　（http://www.heco-hojo.jp)</strong></p>",
     "target_number_of_employees": "従業員数の制約なし",
     "request_reception_presence": "有",
@@ -16423,7 +16423,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-02-29",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYzVMAX",
@@ -16457,7 +16457,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDZ1GMAX",
@@ -16490,7 +16490,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDZ04MAH",
@@ -16524,7 +16524,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDZDHMA5",
@@ -16557,7 +16557,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdNtMAL",
@@ -16586,7 +16586,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-08-07",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYfxMAH",
@@ -16645,7 +16645,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYsRMAX",
@@ -16682,7 +16682,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUmMAP",
@@ -16711,7 +16711,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDZy8MAH",
@@ -16828,7 +16828,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYEGMA5",
@@ -16886,7 +16886,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXvUMAX",
@@ -16915,7 +16915,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-04-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXyuMAH",
@@ -16974,7 +16974,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDddVMAT",
@@ -17032,7 +17032,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDe6YMAT",
@@ -17090,7 +17090,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDe6cMAD",
@@ -17148,7 +17148,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdueMAD",
@@ -17206,7 +17206,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003aZqLUAU",
@@ -17264,7 +17264,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-09-30",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003ot1BUAQ",
@@ -17321,7 +17321,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-10-14",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDeYeMAL",
@@ -17351,7 +17351,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2029-03-14",
     "first_seen": "2026-10-19",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003ykxVUAQ",
@@ -17393,7 +17393,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-02",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003ohEXUAY",
@@ -17450,7 +17450,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-02",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ0000046qPpUAI",
@@ -17509,7 +17509,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-11-05",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDKBZMA5",
@@ -17538,7 +17538,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2025-05-31",
     "first_seen": "2026-11-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDWQuMAP",
@@ -17567,7 +17567,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-11-30",
     "first_seen": "2026-11-21",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYR2MAP",
@@ -17625,7 +17625,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2028-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDbyjMAD",
@@ -17654,7 +17654,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-08-25",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ0000047V4oUAE",
@@ -17683,7 +17683,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-20",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ0000049aA1UAI",
@@ -17712,7 +17712,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-18",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDe82MAD",
@@ -17741,7 +17741,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-20",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003znYLUAY",
@@ -17769,7 +17769,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003zgNCUAY",
@@ -17797,7 +17797,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ0000049swXUAQ",
@@ -17830,7 +17830,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-12",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXmVMAX",
@@ -17887,7 +17887,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003dVevUAE",
@@ -17916,7 +17916,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003rcVFUAY",
@@ -17973,7 +17973,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-16",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003ao2zUAA",
@@ -18032,7 +18032,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-10-31",
     "first_seen": "2026-10-13",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003lu8IUAQ",
@@ -18091,7 +18091,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003tCA5UAM",
@@ -18148,7 +18148,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-03",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003iibVUAQ",
@@ -18205,7 +18205,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2028-01-31",
     "first_seen": "2026-11-03",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003kEuHUAU",
@@ -18262,7 +18262,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-06",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003pvCDUAY",
@@ -18321,7 +18321,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-06",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003qLZhUAM",
@@ -18350,7 +18350,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDX1KMAX",
@@ -18380,7 +18380,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2030-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYBxMAP",
@@ -18437,7 +18437,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYC7MAP",
@@ -18496,7 +18496,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdicMAD",
@@ -18555,7 +18555,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-31",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003wLYbUAM",
@@ -18584,7 +18584,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-11-20",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000004BTqnUAG",
@@ -18613,7 +18613,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-03-31",
     "first_seen": "2026-11-12",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ0000043Od4UAE",
@@ -18642,7 +18642,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-20",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003cAFxUAM",
@@ -18674,7 +18674,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-10-06",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003rYGLUA2",
@@ -18711,7 +18711,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-02-28",
     "first_seen": "2026-10-28",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDa1bMAD",
@@ -18770,7 +18770,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDderMAD",
@@ -18829,7 +18829,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-08-02",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDb6TMAT",
@@ -19089,7 +19089,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDddWMAT",
@@ -19147,7 +19147,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDddXMAT",
@@ -19204,7 +19204,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdfpMAD",
@@ -19235,7 +19235,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-03-31",
     "first_seen": "2026-07-30",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDddZMAT",
@@ -19268,7 +19268,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDddaMAD",
@@ -19311,7 +19311,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDddbMAD",
@@ -19351,7 +19351,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXjyMAH",
@@ -19386,7 +19386,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXjxMAH",
@@ -19430,7 +19430,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ0000041nyrUAA",
@@ -19487,7 +19487,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-24",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ0000041oIDUAY",
@@ -19544,7 +19544,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-24",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W2x000007CStEEAW",
@@ -19573,7 +19573,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W2x000007CStOEAW",
@@ -19601,7 +19601,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDVkeMAH",
@@ -19660,7 +19660,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2026-12-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYTvMAP",
@@ -19717,7 +19717,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY6KMAX",
@@ -19776,7 +19776,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDbpCMAT",
@@ -19833,7 +19833,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2026-01-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDbPLMA1",
@@ -19891,7 +19891,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDHQZMA5",
@@ -19920,7 +19920,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-05",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUPMA5",
@@ -19950,7 +19950,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUQMA5",
@@ -19980,7 +19980,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYZ7MAP",
@@ -20035,7 +20035,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDZ2OMAX",
@@ -20063,7 +20063,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDQuHMAX",
@@ -20092,7 +20092,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY7KMAX",
@@ -20120,7 +20120,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDaTCMA1",
@@ -20179,7 +20179,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-08",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003ePpBUAU",
@@ -20208,7 +20208,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-15",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDK7NMAX",
@@ -20265,7 +20265,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDK7OMAX",
@@ -20322,7 +20322,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDe4iMAD",
@@ -20379,7 +20379,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-14",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDe4nMAD",
@@ -20436,7 +20436,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-14",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDWZ9MAP",
@@ -20495,7 +20495,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-01-15",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDeC1MAL",
@@ -20524,7 +20524,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-08",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYq2MAH",
@@ -20583,7 +20583,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXRpMAP",
@@ -20642,7 +20642,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDZDCMA5",
@@ -20673,7 +20673,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W5h00000ZuemGEAR",
@@ -20732,7 +20732,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDMSsMAP",
@@ -20762,7 +20762,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXH1MAP",
@@ -20819,7 +20819,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYSPMA5",
@@ -20849,7 +20849,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDa1RMAT",
@@ -20878,7 +20878,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdPBMA1",
@@ -20911,7 +20911,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-07-18",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003ZH5uUAG",
@@ -20968,7 +20968,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-09-29",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDVn4MAH",
@@ -20997,7 +20997,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDVn9MAH",
@@ -21026,7 +21026,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDMQvMAP",
@@ -21056,7 +21056,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-04-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW5MAP",
@@ -21084,7 +21084,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW3MAP",
@@ -21112,7 +21112,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW6MAP",
@@ -21140,7 +21140,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW7MAP",
@@ -21168,7 +21168,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW2MAP",
@@ -21196,7 +21196,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDeRiMAL",
@@ -21255,7 +21255,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYvPMAX",
@@ -21313,7 +21313,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUUMA5",
@@ -21370,7 +21370,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-22",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000004HZ0fUAG",
@@ -21427,7 +21427,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-02-01",
     "first_seen": "2026-11-25",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUkMAP",
@@ -21456,7 +21456,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYyhMAH",
@@ -21515,7 +21515,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003Bf7lUAC",
@@ -21544,7 +21544,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdMCMA1",
@@ -21577,7 +21577,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2029-03-31",
     "first_seen": "2026-07-31",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDc0YMAT",
@@ -21605,7 +21605,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-10-08",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDK76MAH",
@@ -21662,7 +21662,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY5VMAX",
@@ -21691,7 +21691,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDZIFMA5",
@@ -21806,7 +21806,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYCmMAP",
@@ -21864,7 +21864,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYSFMA5",
@@ -21894,7 +21894,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYSAMA5",
@@ -21924,7 +21924,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDap3MAD",
@@ -21983,7 +21983,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDddUMAT",
@@ -22040,7 +22040,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-25",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003ps4fUAA",
@@ -22073,7 +22073,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-11-26",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXk9MAH",
@@ -22131,7 +22131,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDL8JMAX",
@@ -22190,7 +22190,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-01-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYvQMAX",
@@ -22248,7 +22248,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY1VMAX",
@@ -22277,7 +22277,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYnpMAH",
@@ -22306,7 +22306,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdm6MAD",
@@ -22338,7 +22338,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-14",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXEmMAP",
@@ -22397,7 +22397,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-09-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXMiMAP",
@@ -22456,7 +22456,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-09-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY6GMAX",
@@ -22513,7 +22513,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDa42MAD",
@@ -22564,7 +22564,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUVMA5",
@@ -22621,7 +22621,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-22",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDbyzMAD",
@@ -22679,7 +22679,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY1kMAH",
@@ -22712,7 +22712,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDd5XMAT",
@@ -22741,7 +22741,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDd9xMAD",
@@ -22770,7 +22770,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdA6MAL",
@@ -22799,7 +22799,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdABMA1",
@@ -22828,7 +22828,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDd9wMAD",
@@ -22857,7 +22857,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ0000040nWHUAY",
@@ -22886,7 +22886,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-29",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUWMA5",
@@ -22924,7 +22924,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-22",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUTMA5",
@@ -22981,7 +22981,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-22",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDX4vMAH",
@@ -23040,7 +23040,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-23",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDVm7MAH",
@@ -23069,7 +23069,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-26",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDbHxMAL",
@@ -23098,7 +23098,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-16",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYffMAH",
@@ -23152,7 +23152,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY7yMAH",
@@ -23182,7 +23182,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY7tMAH",
@@ -23212,7 +23212,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY88MAH",
@@ -23242,7 +23242,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYSUMA5",
@@ -23270,7 +23270,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYsSMAX",
@@ -23323,7 +23323,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXqMMAX",
@@ -23378,7 +23378,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY89MAH",
@@ -23408,7 +23408,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYfwMAH",
@@ -23467,7 +23467,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY91MAH",
@@ -23497,7 +23497,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY9BMAX",
@@ -23527,7 +23527,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY1GMAX",
@@ -23560,7 +23560,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXORMA5",
@@ -23588,7 +23588,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY1fMAH",
@@ -23646,7 +23646,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY96MAH",
@@ -23676,7 +23676,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDacWMAT",
@@ -23723,7 +23723,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYuIMAX",
@@ -23753,7 +23753,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYu3MAH",
@@ -23783,7 +23783,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYSKMA5",
@@ -23811,7 +23811,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYuSMAX",
@@ -23841,7 +23841,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXk8MAH",
@@ -23899,7 +23899,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYuhMAH",
@@ -23929,7 +23929,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYviMAH",
@@ -23959,7 +23959,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYucMAH",
@@ -23989,7 +23989,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYumMAH",
@@ -24019,7 +24019,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYvnMAH",
@@ -24049,7 +24049,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYurMAH",
@@ -24079,7 +24079,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYUXMA5",
@@ -24119,7 +24119,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYvRMAX",
@@ -24159,7 +24159,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY1pMAH",
@@ -24197,7 +24197,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY1uMAH",
@@ -24255,7 +24255,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYvXMAX",
@@ -24314,7 +24314,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYVzMAP",
@@ -24370,7 +24370,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW0MAP",
@@ -24428,7 +24428,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW1MAP",
@@ -24486,7 +24486,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW4MAP",
@@ -24514,7 +24514,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY72MAH",
@@ -24543,7 +24543,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDbz0MAD",
@@ -24580,7 +24580,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDZz6MAH",
@@ -24608,7 +24608,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYuXMAX",
@@ -24638,7 +24638,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY8DMAX",
@@ -24668,7 +24668,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXoBMAX",
@@ -24727,7 +24727,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYCnMAP",
@@ -24785,7 +24785,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY6cMAH",
@@ -24843,7 +24843,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXFjMAP",
@@ -24871,7 +24871,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXENMA5",
@@ -24899,7 +24899,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYCrMAP",
@@ -24950,7 +24950,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY6dMAH",
@@ -24980,7 +24980,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDOsKMAX",
@@ -25008,7 +25008,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY2OMAX",
@@ -25066,7 +25066,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY9gMAH",
@@ -25095,7 +25095,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W2x000003QZLqEAO",
@@ -25123,7 +25123,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDK7KMAX",
@@ -25181,7 +25181,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYCpMAP",
@@ -25236,7 +25236,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY1QMAX",
@@ -25264,7 +25264,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW8MAP",
@@ -25296,7 +25296,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYW9MAP",
@@ -25324,7 +25324,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYWAMA5",
@@ -25352,7 +25352,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYWBMA5",
@@ -25380,7 +25380,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXFfMAP",
@@ -25438,7 +25438,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXFgMAP",
@@ -25496,7 +25496,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXFhMAP",
@@ -25525,7 +25525,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXFiMAP",
@@ -25583,7 +25583,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY1zMAH",
@@ -25641,7 +25641,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ20000087jeOMAQ",
@@ -25670,7 +25670,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDRArMAP",
@@ -25699,7 +25699,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdtHMAT",
@@ -25740,7 +25740,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-08-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXjzMAH",
@@ -25798,7 +25798,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003CWvFUAW",
@@ -25857,7 +25857,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-09-17",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003poQrUAI",
@@ -25974,7 +25974,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-06",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000004CHdtUAG",
@@ -26033,7 +26033,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-13",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYk5MAH",
@@ -26091,7 +26091,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W2x000005iqyXEAQ",
@@ -26120,7 +26120,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdL9MAL",
@@ -26149,7 +26149,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003DRDZUA4",
@@ -26207,7 +26207,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-19",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003l6UrUAI",
@@ -26236,7 +26236,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-14",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000004MP0fUAG",
@@ -26265,7 +26265,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-28",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDaTOMA1",
@@ -26294,7 +26294,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDbosMAD",
@@ -26323,7 +26323,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYimMAH",
@@ -26382,7 +26382,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003n4bqUAA",
@@ -26411,7 +26411,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-14",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY8hMAH",
@@ -26499,7 +26499,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDOrTMAX",
@@ -26557,7 +26557,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdtMMAT",
@@ -26616,7 +26616,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-13",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDdufMAD",
@@ -27515,7 +27515,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-03",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDeSyMAL",
@@ -27574,7 +27574,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDeSxMAL",
@@ -27633,7 +27633,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2028-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDeSvMAL",
@@ -27692,7 +27692,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDeSwMAL",
@@ -27751,7 +27751,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2028-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W5h00000UaiqSEAR",
@@ -27809,7 +27809,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ20000088TQ4MAM",
@@ -27868,7 +27868,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDY24MAH",
@@ -27899,7 +27899,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYCsMAP",
@@ -27928,7 +27928,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W5h00000UbQnXEAV",
@@ -27985,7 +27985,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDUvzMAH",
@@ -28044,7 +28044,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2029-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDVxKMAX",
@@ -28103,7 +28103,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2029-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYk9MAH",
@@ -28162,7 +28162,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYkBMAX",
@@ -28221,7 +28221,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDNhQMAX",
@@ -28279,7 +28279,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2029-03-31",
     "first_seen": "2026-07-11",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDRafMAH",
@@ -28338,7 +28338,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDXK4MAP",
@@ -28367,7 +28367,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W5h00000UbQnSEAV",
@@ -28425,7 +28425,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ2000000pejTMAQ",
@@ -28454,7 +28454,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDNiaMAH",
@@ -28513,7 +28513,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2029-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDYkAMAX",
@@ -28572,7 +28572,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W5h00000GMgXBEA1",
@@ -28627,7 +28627,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W5h00000UbU66EAF",
@@ -28682,7 +28682,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ2000000qhOQMAY",
@@ -28737,7 +28737,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDQEJMA5",
@@ -28792,7 +28792,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2032-10-29",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W2x000007Cos5EAC",
@@ -28850,7 +28850,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2032-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003kp5pUAA",
@@ -28879,7 +28879,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-08",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003kpQnUAI",
@@ -28908,7 +28908,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-08",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WfQ000003kpc5UAA",
@@ -28937,7 +28937,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-08",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0WJ200000CDeTtMAL",
@@ -28966,7 +28966,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-01",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   {
     "id": "jgrants-a0W2x000007CrSAEA0",
@@ -28995,6 +28995,6 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2124-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   }
 ]
