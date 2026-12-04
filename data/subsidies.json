@@ -25814,7 +25814,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-04"
   },
   {
     "id": "jgrants-a0WJ200000CDY1zMAH",
@@ -26295,6 +26295,35 @@
     "last_updated": "2026-12-04"
   },
   {
+    "id": "jgrants-a0WJ200000CDYefMAH",
+    "source": "jgrants",
+    "title": "観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金",
+    "organization": "観光関連事業者デジタルシフト応援事業",
+    "catch_phrase": "東京都内の中小の宿泊事業者向けに、東京都宿泊税条例の改正に伴うシステム導入改修等を支援します！",
+    "summary": null,
+    "amount_max": 2000000,
+    "amount_text": "最大2,000,000円",
+    "subsidy_rate": "2/3",
+    "deadline": "2027-03-31",
+    "start_date": "2026-05-18",
+    "target_industries": [
+      "宿泊業",
+      "飲食サービス業"
+    ],
+    "target_area": "東京都",
+    "category": null,
+    "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH",
+    "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH",
+    "status": "open",
+    "detail_html": "<p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■目的・概要</strong></p><p><span style=\"font-size: 14px;\">東京都宿泊税条例の改正に伴う都内中小企業の宿泊事業者のシステム導入改修等を支援し、宿泊事業者の事務負担軽減及び宿泊税の円滑な徴収を図ることを目的とします。</span></p><p><br></p><p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■応募資格</strong></p><p><span style=\"color: rgb(0, 0, 0); font-size: 14px;\">（１）中小企業者又は個人事業主に該当するもの</span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 14px;\">（２）</span><span style=\"color: black; font-size: 14px;\">次のア～ウの</span><u style=\"color: black; font-size: 14px;\">いずれか</u><span style=\"color: black; font-size: 14px;\">に該当するもの</span></p><p><span style=\"color: black; font-size: 14px;\"> ア　東京都内において、旅館業法（昭和２３年法律第１３８号）第３条第１項の許可を受けて、同法第２条第２項又は第３項の営業を行っている宿泊事業者</span></p><p><span style=\"font-size: 14px; color: black;\"> イ　東京都内において、国家戦略特別区域法（平成２５年法律第１０７号）第１３条第１項の認定を受けて、営業を行っている特区民泊事業者</span></p><p><span style=\"font-size: 14px; color: black;\"> ウ　東京都内において、住宅宿泊事業法（平成２９年法律第６５号）第３条第１項の届出を行い、同法第２条第４項に規定する住宅宿泊事業者</span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 14px;\">（３）</span><span style=\"color: black; font-size: 14px;\">交付申請時点において、</span><span style=\"font-size: 14px; color: rgb(30, 30, 30);\">申請する宿泊施設の経営に責任を有する者が</span><span style=\"font-size: 14px;\">特別徴収義務者として登録しているもの又は登録申請を予定しているもの</span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 14px;\">（４）補助事業の成果を活用し、東京都内で引き続き事業を営む予定であること</span></p><p><span style=\"color: rgb(18, 17, 17); font-size: 14px;\">※上記以外にも補助対象要件がありますので、交付要綱・申請の手引き等をご確認ください。</span></p><p><br></p><p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■問合せ先</strong></p><p><span style=\"font-size: 14px;\">観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）事務局</span></p><p><span style=\"font-size: 14px;\">住所：〒１０１－００３２ 東京都千代田区岩本町２－１－１５ JMFビル神田０１・４階 </span></p><p><span style=\"font-size: 14px;\">電話：０３－６７０６－７９８７</span></p><p><span style=\"font-size: 14px;\">メール：shukuhaku-zei@jtb.com</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■参照URL</strong></p><p><a href=\"https://www.shukuhaku-zei.tokyotourism-onestop.jp\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 0.8rem;\">https://www.shukuhaku-zei.tokyotourism-onestop.jp</a></p>",
+    "target_number_of_employees": "従業員数の制約なし",
+    "request_reception_presence": "有",
+    "is_enable_multiple_request": true,
+    "project_end_deadline": null,
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04"
+  },
+  {
     "id": "jgrants-a0WJ200000CDYk5MAH",
     "source": "jgrants",
     "title": "令和8年度「年収の壁突破」総合対策促進奨励金",
@@ -26350,7 +26379,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-04"
   },
   {
     "id": "jgrants-a0W2x000005iqyXEAQ",
