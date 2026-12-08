@@ -113,7 +113,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-06-21",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDaTDMA1",
@@ -172,7 +172,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDaTFMA1",
@@ -231,7 +231,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDa47MAD",
@@ -17122,64 +17122,6 @@
     "last_updated": "2026-11-30"
   },
   {
-    "id": "jgrants-a0WfQ000003aZqLUAU",
-    "source": "jgrants",
-    "title": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
-    "organization": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
-    "catch_phrase": "成田空港内で働く若者の奨学金返還を支援する企業等に対して補助金を交付します。",
-    "summary": null,
-    "amount_max": null,
-    "amount_text": "不明",
-    "subsidy_rate": "1/2",
-    "deadline": "2026-11-30",
-    "start_date": "2026-10-01",
-    "target_industries": [
-      "漁業",
-      "建設業",
-      "製造業",
-      "電気・ガス・熱供給・水道業",
-      "情報通信業",
-      "複合サービス事業",
-      "サービス業（他に分類されないもの）",
-      "分類不能の産業",
-      "農業",
-      "林業",
-      "鉱業",
-      "採石業",
-      "砂利採取業",
-      "運輸業",
-      "郵便業",
-      "卸売業",
-      "小売業",
-      "金融業",
-      "保険業",
-      "不動産業",
-      "物品賃貸業",
-      "学術研究",
-      "専門・技術サービス業",
-      "宿泊業",
-      "飲食サービス業",
-      "生活関連サービス業",
-      "娯楽業",
-      "教育",
-      "学習支援業",
-      "医療",
-      "福祉"
-    ],
-    "target_area": "全国",
-    "category": null,
-    "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU",
-    "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU",
-    "status": "closed",
-    "detail_html": "<p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■目的・概要</strong></p><p><span style=\"font-size: 12.8px;\">成田国際空港の区域で働く若者を雇用し、その若者の奨学金返還を支援する事業者に対して、支援額の一部を補助します。</span></p><p><span style=\"font-size: 12.8px;\">本補助金は、奨学金返還支援を行う事業者の拡大や採用力の強化、若者の経済的負担の軽減を図り、成田空港への就労・定着及び成田市への移住・定住を促進することを目的としています。</span></p><p><br></p><p><strong style=\"font-size: 14px;\">【令和8年度の概要】</strong></p><ul><li><span style=\"font-size: 12.8px;\">補助対象期間：令和8年4月1日から令和8年9月30日まで</span></li><li><span style=\"font-size: 12.8px;\">補助率：事業者が行った奨学金返還支援額の2分の1</span></li><li><span style=\"font-size: 12.8px;\">補助上限額：支援対象者1人につき月額8,000円</span></li><li><span style=\"font-size: 12.8px;\">対象人数：1事業者につき新規5人まで（継続支援対象者は別枠）</span></li><li><span style=\"font-size: 12.8px;\">補助期間：支援対象者1人につき、事業者が奨学金返還支援を開始した月から最大60か月</span></li></ul><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■補助対象者・応募資格</strong></p><p><span style=\"font-size: 12.8px;\">成田国際空港の区域において現に事業を営み、従業員に対する奨学金返還支援制度を設けている事業者であって、補助対象期間中に、支援対象者に対して次のいずれかの方法により奨学金返還支援を行っている事業者が対象です。</span></p><p><br></p><p><strong style=\"font-size: 14px;\">【手当支給】</strong></p><ul><li><span style=\"font-size: 12.8px;\">従業員に対し、奨学金の返還に要する金額に相当する額を手当として支給するもの</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【代理返還】</strong></p><ul><li><span style=\"font-size: 12.8px;\">従業員に代わり、事業者から奨学金貸与機関へ直接送金するもの</span></li></ul><p><span style=\"font-size: 12.8px;\">なお、次のいずれかに該当する事業者は対象となりません。</span></p><ol><li><span style=\"font-size: 12.8px;\">国、地方公共団体その他これらに準ずる者から出資を受けている者</span></li><li><span style=\"font-size: 12.8px;\">奨学金の返還支援について、国、地方公共団体その他これらに準ずる者から他の補助金、交付金その他の財政的支援を受けている者</span></li><li><span style=\"font-size: 12.8px;\">役員その他これに相当する者が、成田市暴力団排除条例に規定する暴力団員等と認められる者</span></li><li><span style=\"font-size: 12.8px;\">政治活動又は宗教的活動を目的とする者</span></li><li><span style=\"font-size: 12.8px;\">市税を滞納している者</span></li><li><span style=\"font-size: 12.8px;\">その他、市長が不適当と認める者</span></li></ol><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■支援対象者</strong></p><p><span style=\"font-size: 12.8px;\">補助の対象となる従業員は、申請日時点で奨学金返還支援制度を設けている事業者の正社員であり、次の要件をすべて満たす方です。</span></p><p><br></p><p><strong style=\"font-size: 14px;\">【雇用時期】</strong></p><ul><li><span style=\"font-size: 12.8px;\">令和8年4月1日から令和8年9月30日までの間に、対象事業者に正社員として雇用された方</span></li><li><span style=\"font-size: 12.8px;\">前年度以前から本補助金による支援を受けている継続支援対象者</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【年齢】</strong></p><ul><li><span style=\"font-size: 12.8px;\">正社員として雇用された日において29歳以下であること。</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【過去の支援状況】</strong></p><ul><li><span style=\"font-size: 12.8px;\">過去に本補助金に係る奨学金返還支援を受けていないこと（※継続支援対象者を除きます。）。</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【奨学金を返還していること】</strong></p><ul><li><span style=\"font-size: 12.8px;\">補助対象期間中に、貸与された奨学金を主たる債務者として実際に返還していること（事業者による代理返還を含みます。）。</span></li><li><span style=\"font-size: 12.8px;\">奨学金返還について、国、地方公共団体等から他の補助金、交付金その他の財政的支援を受けていないこと。</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【就業場所】</strong></p><ul><li><span style=\"font-size: 12.8px;\">補助対象期間中、成田国際空港の区域を主たる就業の場所として勤務していること。</span></li></ul><p><span style=\"font-size: 12.8px;\">※「主たる就業の場所」とは、雇用契約書又は労働条件通知書に「就業の場所」として記載されている場所や、業務を開始し、又は終了する場所など、主として業務に携わる場所をいいます。</span></p><p><br></p><p><strong style=\"font-size: 14px;\">【居住地】</strong></p><ul><li><span style=\"font-size: 12.8px;\">補助対象期間中、成田市内に居住し、成田市の住民基本台帳に記録されていること。</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【雇用保険】</strong></p><ul><li><span style=\"font-size: 12.8px;\">雇用保険の被保険者であること。</span></li></ul><p><span style=\"font-size: 12.8px;\">﻿</span></p><p><strong style=\"font-size: 14px;\">【市税】</strong></p><ul><li><span style=\"font-size: 12.8px;\">市税を滞納していないこと。</span></li></ul><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■対象となる補助金</strong></p><p><span style=\"font-size: 12.8px;\">就学時に貸与を受けた次の奨学金が対象です。</span></p><ul><li><span style=\"font-size: 12.8px;\">独立行政法人日本学生支援機構が貸与する奨学金</span></li><li><span style=\"font-size: 12.8px;\">地方公共団体、大学、公益法人、民間企業等が貸与する奨学金</span></li><li><span style=\"font-size: 12.8px;\">その他、市長が特に必要と認めるもの</span></li></ul><p><span style=\"font-size: 12.8px;\">ただし、成田市が貸与する奨学金及び返還を免除される奨学金は対象となりません。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■補助金額</strong></p><p><span style=\"font-size: 12.8px;\">支援対象者1人につき、補助対象期間中に事業者が行った手当支給又は代理返還に要した経費の2分の1を補助します。</span></p><p><span style=\"font-size: 12.8px;\">ただし、支援対象者1人につき月額8,000円が上限です。</span></p><p><span style=\"font-size: 12.8px;\">また、算定した補助金額に1,000円未満の端数がある場合は切り捨てます。</span></p><p><span style=\"font-size: 12.8px;\">補助対象となる支援対象者は、1事業者につき新規5人までです。継続支援対象者がいる場合は、その人数に5人を加えた人数まで対象となります。</span></p><p><span style=\"font-size: 12.8px;\">支援対象者1人当たりの補助対象期間は、事業者がその方への奨学金返還支援を開始した月から最大60か月です。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■申請方法</strong></p><p><span style=\"font-size: 12.8px;\">申請は、Jグランツによる電子申請で受け付けます。</span></p><p><span style=\"font-size: 12.8px;\">申請に当たっては、交付申請書、事業報告書のほか、雇用契約書又は労働条件通知書、雇用保険関係書類、奨学金の返還状況や事業者による支援実績を確認できる書類などの提出が必要です。</span></p><p><span style=\"font-size: 12.8px;\">必要書類や各要件の詳細については、下記の成田市ホームページをご確認ください。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■問合せ先</strong></p><p><span style=\"font-size: 12.8px;\">成田市 企画政策部 企画政策課</span></p><p><span style=\"font-size: 12.8px;\">〒286-8585 千葉県成田市花崎町760番地</span></p><p><span style=\"font-size: 12.8px;\">電話番号：0476-20-1500</span></p><p><span style=\"font-size: 12.8px;\">メールアドレス：kikaku@city.narita.chiba.jp</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■参照URL</strong></p><p><a href=\"https://www.city.narita.chiba.jp/business/page0101_00103.html\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.city.narita.chiba.jp/business/page0101_00103.html</a></p>",
-    "target_number_of_employees": "従業員数の制約なし",
-    "request_reception_presence": "有",
-    "is_enable_multiple_request": true,
-    "project_end_deadline": "2026-09-30",
-    "first_seen": "2026-10-01",
-    "last_updated": "2026-11-30"
-  },
-  {
     "id": "jgrants-a0WfQ000003ot1BUAQ",
     "source": "jgrants",
     "title": "東京都商店街防災力向上緊急支援事業",
@@ -17682,7 +17624,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003zgNCUAY",
@@ -17710,7 +17652,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ0000049swXUAQ",
@@ -17743,7 +17685,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-12",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXkTMAX",
@@ -17801,7 +17743,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXmVMAX",
@@ -17858,7 +17800,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003dVevUAE",
@@ -17887,7 +17829,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003rcVFUAY",
@@ -17944,7 +17886,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-16",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003ao2zUAA",
@@ -18003,7 +17945,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-10-31",
     "first_seen": "2026-10-13",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003lu8IUAQ",
@@ -18062,7 +18004,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003tCA5UAM",
@@ -18119,7 +18061,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-03",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003iibVUAQ",
@@ -18176,7 +18118,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2028-01-31",
     "first_seen": "2026-11-03",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003kEuHUAU",
@@ -18233,7 +18175,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-06",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004H0qvUAC",
@@ -18262,7 +18204,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003pvCDUAY",
@@ -18321,7 +18263,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-06",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003qLZhUAM",
@@ -18350,7 +18292,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDX1KMAX",
@@ -18380,7 +18322,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2030-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYBxMAP",
@@ -18437,7 +18379,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYC7MAP",
@@ -18496,7 +18438,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdicMAD",
@@ -18555,7 +18497,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-31",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003wLYbUAM",
@@ -18584,7 +18526,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-11-20",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004BTqnUAG",
@@ -18613,7 +18555,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-03-31",
     "first_seen": "2026-11-12",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003xRGzUAM",
@@ -18670,7 +18612,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-07-30",
     "first_seen": "2026-11-30",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ0000043Od4UAE",
@@ -18692,14 +18634,14 @@
     "category": null,
     "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE",
     "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE",
-    "status": "open",
+    "status": "closing_soon",
     "detail_html": "<p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/CD2_100459.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/CD2_100459.html</a></p>",
     "target_number_of_employees": "従業員数の制約なし",
     "request_reception_presence": "有",
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-20",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003cAFxUAM",
@@ -18731,7 +18673,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-10-06",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003rYGLUA2",
@@ -18768,7 +18710,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-02-28",
     "first_seen": "2026-10-28",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDa1bMAD",
@@ -18827,7 +18769,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDderMAD",
@@ -18886,7 +18828,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-08-02",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDb6TMAT",
@@ -19146,7 +19088,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDddWMAT",
@@ -19204,7 +19146,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDddXMAT",
@@ -19261,7 +19203,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdfpMAD",
@@ -19292,7 +19234,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-03-31",
     "first_seen": "2026-07-30",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDddZMAT",
@@ -19325,7 +19267,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDddaMAD",
@@ -19368,7 +19310,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDddbMAD",
@@ -19408,7 +19350,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXjyMAH",
@@ -19443,7 +19385,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXjxMAH",
@@ -19487,7 +19429,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ0000041nyrUAA",
@@ -19544,7 +19486,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-24",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ0000041oIDUAY",
@@ -19601,7 +19543,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-24",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W2x000007CStEEAW",
@@ -19630,7 +19572,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W2x000007CStOEAW",
@@ -19658,7 +19600,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDVkeMAH",
@@ -19717,7 +19659,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2026-12-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYTvMAP",
@@ -19774,7 +19716,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY6KMAX",
@@ -19833,7 +19775,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDbpCMAT",
@@ -19890,7 +19832,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2026-01-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDbPLMA1",
@@ -19948,7 +19890,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDHQZMA5",
@@ -20007,7 +19949,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYUQMA5",
@@ -20037,7 +19979,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYZ7MAP",
@@ -20092,7 +20034,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDZ2OMAX",
@@ -20120,7 +20062,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDQuHMAX",
@@ -20149,7 +20091,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY7KMAX",
@@ -20177,7 +20119,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDaTCMA1",
@@ -20236,7 +20178,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-08",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003ePpBUAU",
@@ -20265,7 +20207,36 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-15",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
+  },
+  {
+    "id": "jgrants-a0WfQ000004CX4LUAW",
+    "source": "jgrants",
+    "title": "「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募",
+    "organization": "P23004_競争的な水素サプライチェーン構築に向けた技術開発事業",
+    "catch_phrase": null,
+    "summary": null,
+    "amount_max": null,
+    "amount_text": "不明",
+    "subsidy_rate": null,
+    "deadline": "2027-01-07",
+    "start_date": "2026-12-08",
+    "target_industries": [
+      "学術研究",
+      "専門・技術サービス業"
+    ],
+    "target_area": "全国",
+    "category": null,
+    "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CX4LUAW",
+    "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CX4LUAW",
+    "status": "open",
+    "detail_html": "<p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/SE2_100001_00143.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/SE2_100001_00143.html</a></p>",
+    "target_number_of_employees": "従業員数の制約なし",
+    "request_reception_presence": "有",
+    "is_enable_multiple_request": true,
+    "project_end_deadline": null,
+    "first_seen": "2026-12-08",
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDK7NMAX",
@@ -20322,7 +20293,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDK7OMAX",
@@ -20379,7 +20350,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDe4iMAD",
@@ -20436,7 +20407,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-14",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDe4nMAD",
@@ -20493,7 +20464,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-14",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDWZ9MAP",
@@ -20552,7 +20523,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-01-15",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDeC1MAL",
@@ -20581,7 +20552,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-08",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYq2MAH",
@@ -20640,7 +20611,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXRpMAP",
@@ -20699,7 +20670,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDZDCMA5",
@@ -20730,7 +20701,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W5h00000ZuemGEAR",
@@ -20789,7 +20760,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDMSsMAP",
@@ -20819,7 +20790,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXH1MAP",
@@ -20876,7 +20847,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYSPMA5",
@@ -20906,7 +20877,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDa1RMAT",
@@ -20935,7 +20906,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdPBMA1",
@@ -20968,7 +20939,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-07-18",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003ZH5uUAG",
@@ -21025,7 +20996,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-09-29",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDVn4MAH",
@@ -21054,7 +21025,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDVn9MAH",
@@ -21083,7 +21054,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDMQvMAP",
@@ -21113,7 +21084,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-04-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdNtMAL",
@@ -21142,7 +21113,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-08-07",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW5MAP",
@@ -21170,7 +21141,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW3MAP",
@@ -21198,7 +21169,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW6MAP",
@@ -21226,7 +21197,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW7MAP",
@@ -21254,7 +21225,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW2MAP",
@@ -21282,7 +21253,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDeRiMAL",
@@ -21341,7 +21312,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYvPMAX",
@@ -21399,7 +21370,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYUUMA5",
@@ -21456,7 +21427,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-22",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004HZ0fUAG",
@@ -21513,7 +21484,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-02-01",
     "first_seen": "2026-11-25",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYUkMAP",
@@ -21542,7 +21513,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYyhMAH",
@@ -21601,7 +21572,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003Bf7lUAC",
@@ -21630,7 +21601,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdMCMA1",
@@ -21663,7 +21634,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2029-03-31",
     "first_seen": "2026-07-31",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDc0YMAT",
@@ -21691,7 +21662,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-10-08",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDK76MAH",
@@ -21748,7 +21719,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY5VMAX",
@@ -21777,7 +21748,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDZIFMA5",
@@ -21892,7 +21863,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYCmMAP",
@@ -21950,7 +21921,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYSFMA5",
@@ -21980,7 +21951,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYSAMA5",
@@ -22010,7 +21981,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDap3MAD",
@@ -22069,7 +22040,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDddUMAT",
@@ -22126,7 +22097,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-25",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003ps4fUAA",
@@ -22159,7 +22130,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-26",
     "first_seen": "2026-11-26",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdemMAD",
@@ -22188,7 +22159,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-11-30",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004RFQTUA4",
@@ -22217,7 +22188,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004REW1UAO",
@@ -22246,7 +22217,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004RG4nUAG",
@@ -22275,7 +22246,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004RFGnUAO",
@@ -22304,7 +22275,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXk9MAH",
@@ -22362,7 +22333,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDL8JMAX",
@@ -22421,7 +22392,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-01-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYvQMAX",
@@ -22479,7 +22450,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-02-28",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY1VMAX",
@@ -22508,7 +22479,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYnpMAH",
@@ -22531,13 +22502,13 @@
     "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH",
     "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH",
     "status": "open",
-    "detail_html": "<p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■概要</strong></p><p><span style=\"font-size: 14px;\">　都内の乗合バス事業者が、女性、若者又は就職氷河期世代をバス運転手として新たに採用し、人材育成に取り組んだ場合に奨励金を支給します。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■受付期間</strong></p><p><span style=\"font-size: 14px;\">　令和8年５月29日(金)から令和9年2月28日(日)まで</span></p><p><span style=\"font-size: 14px;\">　※　予算の上限に達した場合は、受付期間内でも受付を終了します。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■対象事業者の主な要件</strong></p><p><span style=\"font-size: 14px;\">・都内に本社又は主たる事業所を置く乗合バス事業者で、中小企業等に該当すること</span></p><p><span style=\"font-size: 14px;\">・東京都内を含む路線又は営業区域において運行していること</span></p><p><span style=\"font-size: 14px;\">・女性、若者又は就職氷河期世代を正規雇用の運転手として新たに採用し、大型二種免許の取得に係る講習費用を全額負担し、大型二種免許を取得させていること</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■お問合せ先</strong></p><p><span style=\"font-size: 14px;\">　バス事業者人材開発支援奨励金　事務局</span></p><p><span style=\"font-size: 14px;\">　TEL：03-4550-0961（平日9時～17時）</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■ホームページ</strong></p><p><span style=\"font-size: 14px;\">　</span><a href=\"https://bus-jinzai.shigotozaidan.or.jp\" target=\"_blank\" style=\"font-size: 16px;\">https://bus-jinzai.shigotozaidan.or.jp</a></p><p><br></p><p><span style=\"font-size: 14px;\">※本奨励金の概要・申請方法・手続きの流れなどについて、下記「詳細」欄に掲載している「募集要項」を必ずお読みください。</span></p>",
+    "detail_html": "<p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■概要</strong></p><p><span style=\"font-size: 14px;\">　都内の乗合バス事業者が、女性、若者又は就職氷河期世代をバス運転手として新たに採用し、人材育成に取り組んだ場合に奨励金を支給します。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■受付期間</strong></p><p><span style=\"font-size: 14px;\">　令和8年５月29日(金)から令和9年2月28日(日)まで</span></p><p><span style=\"font-size: 14px;\">　※　予算の上限に達した場合は、受付期間内でも受付を終了します。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■対象事業者の主な要件</strong></p><p><span style=\"font-size: 14px;\">・都内に本社又は主たる事業所を置く乗合バス事業者で、中小企業等に該当すること</span></p><p><span style=\"font-size: 14px;\">・東京都内を含む路線又は営業区域において運行していること</span></p><p><span style=\"font-size: 14px;\">・女性、若者又は就職氷河期世代を正規雇用の運転手として新たに採用し、大型二種免許の取得に係る講習費用を全額負担し、大型二種免許を取得させていること</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■お問合せ先</strong></p><p><span style=\"font-size: 14px;\">　バス事業者人材開発支援奨励金　事務局</span></p><p><span style=\"font-size: 14px;\">　TEL：03-4550-0961（平日9時～17時）</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■ホームページ</strong></p><p><span style=\"font-size: 14px;\">　</span><a href=\"https://bus-jinzai.shigotozaidan.or.jp\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://bus-jinzai.shigotozaidan.or.jp</a></p><p><br></p><p><span style=\"font-size: 14px;\">※本奨励金の概要・申請方法・手続きの流れなどについて、下記「詳細」欄に掲載している「募集要項」を必ずお読みください。</span></p>",
     "target_number_of_employees": "300名以下",
     "request_reception_presence": "有",
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdm6MAD",
@@ -22569,7 +22540,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-14",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXEmMAP",
@@ -22628,7 +22599,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-09-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXMiMAP",
@@ -22687,7 +22658,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-09-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY6GMAX",
@@ -22744,7 +22715,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDa42MAD",
@@ -22795,7 +22766,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYUVMA5",
@@ -22852,7 +22823,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-22",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDbyzMAD",
@@ -22910,7 +22881,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY1kMAH",
@@ -22943,7 +22914,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDd5XMAT",
@@ -22972,7 +22943,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDd9xMAD",
@@ -23001,7 +22972,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdA6MAL",
@@ -23030,7 +23001,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdABMA1",
@@ -23059,7 +23030,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDd9wMAD",
@@ -23088,7 +23059,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-30",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ0000040nWHUAY",
@@ -23117,7 +23088,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-29",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYUWMA5",
@@ -23155,7 +23126,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-22",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYUTMA5",
@@ -23212,7 +23183,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-22",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDX4vMAH",
@@ -23271,7 +23242,65 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-23",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
+  },
+  {
+    "id": "jgrants-a0WfQ000003aZqLUAU",
+    "source": "jgrants",
+    "title": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
+    "organization": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
+    "catch_phrase": "成田空港内で働く若者の奨学金返還を支援する企業等に対して補助金を交付します。",
+    "summary": null,
+    "amount_max": null,
+    "amount_text": "不明",
+    "subsidy_rate": "1/2",
+    "deadline": "2027-03-31",
+    "start_date": "2026-10-01",
+    "target_industries": [
+      "漁業",
+      "建設業",
+      "製造業",
+      "電気・ガス・熱供給・水道業",
+      "情報通信業",
+      "複合サービス事業",
+      "サービス業（他に分類されないもの）",
+      "分類不能の産業",
+      "農業",
+      "林業",
+      "鉱業",
+      "採石業",
+      "砂利採取業",
+      "運輸業",
+      "郵便業",
+      "卸売業",
+      "小売業",
+      "金融業",
+      "保険業",
+      "不動産業",
+      "物品賃貸業",
+      "学術研究",
+      "専門・技術サービス業",
+      "宿泊業",
+      "飲食サービス業",
+      "生活関連サービス業",
+      "娯楽業",
+      "教育",
+      "学習支援業",
+      "医療",
+      "福祉"
+    ],
+    "target_area": "全国",
+    "category": null,
+    "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU",
+    "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU",
+    "status": "open",
+    "detail_html": "<p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■目的・概要</strong></p><p><span style=\"font-size: 12.8px;\">成田国際空港の区域で働く若者を雇用し、その若者の奨学金返還を支援する事業者に対して、支援額の一部を補助します。</span></p><p><span style=\"font-size: 12.8px;\">本補助金は、奨学金返還支援を行う事業者の拡大や採用力の強化、若者の経済的負担の軽減を図り、成田空港への就労・定着及び成田市への移住・定住を促進することを目的としています。</span></p><p><br></p><p><strong style=\"font-size: 14px;\">【令和8年度の概要】</strong></p><ul><li><span style=\"font-size: 12.8px;\">補助対象期間：令和8年4月1日から令和8年9月30日まで</span></li><li><span style=\"font-size: 12.8px;\">補助率：事業者が行った奨学金返還支援額の2分の1</span></li><li><span style=\"font-size: 12.8px;\">補助上限額：支援対象者1人につき月額8,000円</span></li><li><span style=\"font-size: 12.8px;\">対象人数：1事業者につき新規5人まで（継続支援対象者は別枠）</span></li><li><span style=\"font-size: 12.8px;\">補助期間：支援対象者1人につき、事業者が奨学金返還支援を開始した月から最大60か月</span></li></ul><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■補助対象者・応募資格</strong></p><p><span style=\"font-size: 12.8px;\">成田国際空港の区域において現に事業を営み、従業員に対する奨学金返還支援制度を設けている事業者であって、補助対象期間中に、支援対象者に対して次のいずれかの方法により奨学金返還支援を行っている事業者が対象です。</span></p><p><br></p><p><strong style=\"font-size: 14px;\">【手当支給】</strong></p><ul><li><span style=\"font-size: 12.8px;\">従業員に対し、奨学金の返還に要する金額に相当する額を手当として支給するもの</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【代理返還】</strong></p><ul><li><span style=\"font-size: 12.8px;\">従業員に代わり、事業者から奨学金貸与機関へ直接送金するもの</span></li></ul><p><span style=\"font-size: 12.8px;\">なお、次のいずれかに該当する事業者は対象となりません。</span></p><ol><li><span style=\"font-size: 12.8px;\">国、地方公共団体その他これらに準ずる者から出資を受けている者</span></li><li><span style=\"font-size: 12.8px;\">奨学金の返還支援について、国、地方公共団体その他これらに準ずる者から他の補助金、交付金その他の財政的支援を受けている者</span></li><li><span style=\"font-size: 12.8px;\">役員その他これに相当する者が、成田市暴力団排除条例に規定する暴力団員等と認められる者</span></li><li><span style=\"font-size: 12.8px;\">政治活動又は宗教的活動を目的とする者</span></li><li><span style=\"font-size: 12.8px;\">市税を滞納している者</span></li><li><span style=\"font-size: 12.8px;\">その他、市長が不適当と認める者</span></li></ol><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■支援対象者</strong></p><p><span style=\"font-size: 12.8px;\">補助の対象となる従業員は、申請日時点で奨学金返還支援制度を設けている事業者の正社員であり、次の要件をすべて満たす方です。</span></p><p><br></p><p><strong style=\"font-size: 14px;\">【雇用時期】</strong></p><ul><li><span style=\"font-size: 12.8px;\">令和8年4月1日から令和8年9月30日までの間に、対象事業者に正社員として雇用された方</span></li><li><span style=\"font-size: 12.8px;\">前年度以前から本補助金による支援を受けている継続支援対象者</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【年齢】</strong></p><ul><li><span style=\"font-size: 12.8px;\">正社員として雇用された日において29歳以下であること。</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【過去の支援状況】</strong></p><ul><li><span style=\"font-size: 12.8px;\">過去に本補助金に係る奨学金返還支援を受けていないこと（※継続支援対象者を除きます。）。</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【奨学金を返還していること】</strong></p><ul><li><span style=\"font-size: 12.8px;\">補助対象期間中に、貸与された奨学金を主たる債務者として実際に返還していること（事業者による代理返還を含みます。）。</span></li><li><span style=\"font-size: 12.8px;\">奨学金返還について、国、地方公共団体等から他の補助金、交付金その他の財政的支援を受けていないこと。</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【就業場所】</strong></p><ul><li><span style=\"font-size: 12.8px;\">補助対象期間中、成田国際空港の区域を主たる就業の場所として勤務していること。</span></li></ul><p><span style=\"font-size: 12.8px;\">※「主たる就業の場所」とは、雇用契約書又は労働条件通知書に「就業の場所」として記載されている場所や、業務を開始し、又は終了する場所など、主として業務に携わる場所をいいます。</span></p><p><br></p><p><strong style=\"font-size: 14px;\">【居住地】</strong></p><ul><li><span style=\"font-size: 12.8px;\">補助対象期間中、成田市内に居住し、成田市の住民基本台帳に記録されていること。</span></li></ul><p><br></p><p><strong style=\"font-size: 14px;\">【雇用保険】</strong></p><ul><li><span style=\"font-size: 12.8px;\">雇用保険の被保険者であること。</span></li></ul><p><span style=\"font-size: 12.8px;\">﻿</span></p><p><strong style=\"font-size: 14px;\">【市税】</strong></p><ul><li><span style=\"font-size: 12.8px;\">市税を滞納していないこと。</span></li></ul><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■対象となる補助金</strong></p><p><span style=\"font-size: 12.8px;\">就学時に貸与を受けた次の奨学金が対象です。</span></p><ul><li><span style=\"font-size: 12.8px;\">独立行政法人日本学生支援機構が貸与する奨学金</span></li><li><span style=\"font-size: 12.8px;\">地方公共団体、大学、公益法人、民間企業等が貸与する奨学金</span></li><li><span style=\"font-size: 12.8px;\">その他、市長が特に必要と認めるもの</span></li></ul><p><span style=\"font-size: 12.8px;\">ただし、成田市が貸与する奨学金及び返還を免除される奨学金は対象となりません。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■補助金額</strong></p><p><span style=\"font-size: 12.8px;\">支援対象者1人につき、補助対象期間中に事業者が行った手当支給又は代理返還に要した経費の2分の1を補助します。</span></p><p><span style=\"font-size: 12.8px;\">ただし、支援対象者1人につき月額8,000円が上限です。</span></p><p><span style=\"font-size: 12.8px;\">また、算定した補助金額に1,000円未満の端数がある場合は切り捨てます。</span></p><p><span style=\"font-size: 12.8px;\">補助対象となる支援対象者は、1事業者につき新規5人までです。継続支援対象者がいる場合は、その人数に5人を加えた人数まで対象となります。</span></p><p><span style=\"font-size: 12.8px;\">支援対象者1人当たりの補助対象期間は、事業者がその方への奨学金返還支援を開始した月から最大60か月です。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■申請方法</strong></p><p><span style=\"font-size: 12.8px;\">申請は、Jグランツによる電子申請で受け付けます。</span></p><p><span style=\"font-size: 12.8px;\">申請に当たっては、交付申請書、事業報告書のほか、雇用契約書又は労働条件通知書、雇用保険関係書類、奨学金の返還状況や事業者による支援実績を確認できる書類などの提出が必要です。</span></p><p><span style=\"font-size: 12.8px;\">必要書類や各要件の詳細については、下記の成田市ホームページをご確認ください。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■問合せ先</strong></p><p><span style=\"font-size: 12.8px;\">成田市 企画政策部 企画政策課</span></p><p><span style=\"font-size: 12.8px;\">〒286-8585 千葉県成田市花崎町760番地</span></p><p><span style=\"font-size: 12.8px;\">電話番号：0476-20-1500</span></p><p><span style=\"font-size: 12.8px;\">メールアドレス：kikaku@city.narita.chiba.jp</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■参照URL</strong></p><p><a href=\"https://www.city.narita.chiba.jp/business/page0101_00103.html\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.city.narita.chiba.jp/business/page0101_00103.html</a></p>",
+    "target_number_of_employees": "従業員数の制約なし",
+    "request_reception_presence": "有",
+    "is_enable_multiple_request": true,
+    "project_end_deadline": "2026-09-30",
+    "first_seen": "2026-10-01",
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDVm7MAH",
@@ -23300,7 +23329,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-26",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDbHxMAL",
@@ -23323,13 +23352,13 @@
     "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbHxMAL",
     "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbHxMAL",
     "status": "open",
-    "detail_html": "<p><strong style=\"font-size: 18px; color: rgb(255, 0, 0);\">○<u>過年度</u>に補助金の交付を受けた医療機関・薬局様へ</strong></p><p><span style=\"font-size: 16px; color: rgb(255, 0, 0);\">消費税及び地方消費税の仕入控除税額報告を受け付けております。</span></p><p><span style=\"font-size: 16px; color: rgb(255, 0, 0);\">手引き及び申請書類を本ページ最下部の「詳細」よりダウンロードのうえご対応をお願いいたします。</span></p><p><br></p><p><strong style=\"color: rgb(255, 0, 0); font-size: 16px;\"><u>※今年度（令和８年度）</u>新たに補助金の交付を希望する医療機関・薬局様へ</strong></p><p><span style=\"color: rgb(255, 0, 0); font-size: 16px;\">以下の詳細ページよりご申請をお願いいたします。</span></p><p><br></p><p><br></p><p><br></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\">■目的・概要</strong></p><p class=\"ql-indent-1\"><span style=\"color: black; font-size: 14pt;\">医療機関等がマイナンバーカードを公費負担医療及び地方単独医療費助成の受給者証として利用可能とするために実施するPMH（Public Medical Hub）接続に必要なシステム改修等に係る費用の一部を補助します。</span></p><p><br></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\">■根拠法令</strong></p><p class=\"ql-indent-1\"><span style=\"color: black; font-size: 14pt;\">医療DX推進に向けた医療機関等におけるマイナンバーカード利活用推進事業補助金交付要綱</span></p><p><br></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\">■応募資格</strong></p><p><span style=\"color: black; font-size: 14pt;\"> 　　医療DX推進に向けた医療機関等におけるマイナンバーカード利活用推進事業補助金交付要綱第４条のとおり</span></p><p><br></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\">■地理条件</strong></p><p class=\"ql-indent-1\"><span style=\"color: black; font-size: 14pt;\">東京都内</span></p><p><br></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">■補助額上限</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14pt; color: black;\">・病院：141,000円</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 14pt; color: black;\">・診療所、薬局：18,000円</span></p><p class=\"ql-indent-1\"></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">■申請期限</strong></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">　　</strong><strong style=\"font-size: 18px; color: rgb(250, 3, 3);\">令和９年２月26日</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 10pt; color: rgb(0, 0, 0); font-family: Helvetica, Arial, sans-serif;\">※予算の範囲内で実施する補助金のため、予算上限に到達した場合は申請期限より前に終了する可能性があります。</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 10pt; color: rgb(0, 0, 0); font-family: Helvetica, Arial, sans-serif;\">    そのため、改修が完了し、申請書類がご準備できましたら、お早めの申請をお願いします。 </span></p><p class=\"ql-indent-1\">※過年度の<strong style=\"font-size: 16px;\"><u>消費税及び地方消費税に係る仕入控除税額の報告は、</u></strong><strong style=\"font-size: 16px; color: rgb(255, 5, 5);\"><u>令和８年９月30日</u></strong><strong style=\"font-size: 16px;\"><u>が申請期限</u></strong><span style=\"font-size: 12.8px;\">です。</span></p><p><br></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\">■問合せ先</strong></p><p class=\"ql-indent-1\"><span style=\"color: rgb(0, 0, 0); font-size: 18px;\">東京都マイナンバーカード利活用推進事業事務局</span></p><p class=\"ql-indent-1\"><span style=\"color: rgb(0, 0, 0); font-size: 18px;\">TEL：</span><span style=\"font-size: 18px;\">0120-979-850</span><span style=\"font-size: 18px; color: rgb(0, 0, 0);\">（土日祝日・年末年始を除く９時から17時まで） </span></p><p><br></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\">■参照URL</strong></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\"> </strong><span style=\"color: rgb(14, 15, 15); font-size: 14pt;\">東京都</span></p><p class=\"ql-indent-1\"><strong style=\"font-size: 18px;\"><u>医療機関等におけるマイナンバーカード利活用推進事業　特設ホームページ</u></strong></p><p class=\"ql-indent-1\"><a href=\"https://pmh-hojokin2026.metro.tokyo.lg.jp\" rel=\"noopener noreferrer\" target=\"_blank\">https://pmh-hojokin2026.metro.tokyo.lg.jp</a></p><p class=\"ql-indent-1\"><strong style=\"font-size: 18px;\"><u>東京都デジタルサービス局ホームページ</u></strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 18px;\">母子保健オンラインサービス（PMH）</span></p><p class=\"ql-indent-1\"><a href=\"https://www.digitalservice.metro.tokyo.lg.jp/business/2030vision/kodomodx/pmh\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.digitalservice.metro.tokyo.lg.jp/business/2030vision/kodomodx/pmh</a></p><p><br></p><p class=\"ql-indent-1\"><span style=\"color: rgb(14, 15, 15); font-size: 18.6667px;\">厚生労働省</span></p><p class=\"ql-indent-1\"><strong style=\"font-size: 18px;\"><u>社会保険診療報酬支払基金　医療機関向け総合ポータルサイト</u></strong></p><p class=\"ql-indent-1\"><span style=\"color: rgb(0, 0, 0); font-size: 14pt;\">医療費助成のオンライン資格確認・マイナ診察券に係る助成金について</span></p><p class=\"ql-indent-1\"><span style=\"color: rgb(0, 0, 0); font-size: 14pt;\">(医療機関等におけるマイナンバーカード利活用推進事業)</span></p><p class=\"ql-indent-1\"><a href=\"https://iryohokenjyoho.service-now.com/csm?id=kb_article_view&amp;sysparm_article=KB0011504\" rel=\"noopener noreferrer\" target=\"_blank\">https://iryohokenjyoho.service-now.com/csm?id=kb_article_view&amp;sysparm_article=KB0011504</a></p><p class=\"ql-indent-1\"><span style=\"font-size: 12.8px;\">問合せ先</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 12.8px;\">オンライン資格確認等コールセンター　0800-080-4583（通話無料）</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 12.8px;\">月曜日～金曜日（祝日を除く）8：00～18：00 土曜日（祝日を除く）8：00～16：00</span></p>",
+    "detail_html": "<p><strong style=\"color: rgb(255, 0, 0); font-size: 18px;\">○<u>過年度</u>に補助金の交付を受けた医療機関・薬局様へ</strong></p><p><span style=\"color: rgb(255, 0, 0); font-size: 16px;\">消費税及び地方消費税の仕入控除税額報告を受け付けております。</span></p><p><span style=\"color: rgb(255, 0, 0); font-size: 16px;\">手引き及び申請書類を本ページ最下部の「詳細」よりダウンロードのうえご対応をお願いいたします。</span></p><p><span style=\"font-size: 16px; color: rgb(255, 0, 0);\">なお、10月に手引きを更新しております。申請の際は、最新のものをご参照ください。</span></p><p><br></p><p><strong style=\"font-size: 16px; color: rgb(255, 0, 0);\"><u>※今年度（令和８年度）</u>新たに補助金の交付を希望する医療機関・薬局様へ</strong></p><p><span style=\"font-size: 16px; color: rgb(255, 0, 0);\">以下の詳細ページよりご申請をお願いいたします。</span></p><p><br></p><p><br></p><p><br></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">■目的・概要</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14pt; color: black;\">医療機関等がマイナンバーカードを公費負担医療及び地方単独医療費助成の受給者証として利用可能とするために実施するPMH（Public Medical Hub）接続に必要なシステム改修等に係る費用の一部を補助します。</span></p><p><br></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">■根拠法令</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14pt; color: black;\">医療DX推進に向けた医療機関等におけるマイナンバーカード利活用推進事業補助金交付要綱</span></p><p><br></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">■応募資格</strong></p><p><span style=\"font-size: 14pt; color: black;\"> 医療DX推進に向けた医療機関等におけるマイナンバーカード利活用推進事業補助金交付要綱第４条のとおり</span></p><p><br></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">■地理条件</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14pt; color: black;\">東京都内</span></p><p><br></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\">■補助額上限</strong></p><p class=\"ql-indent-1\"><span style=\"color: black; font-size: 14pt;\">・病院：141,000円</span></p><p class=\"ql-indent-1\"><span style=\"color: black; font-size: 14pt;\">・診療所、薬局：18,000円</span></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\">■申請期限</strong></p><p><strong style=\"color: rgb(68, 114, 196); font-size: 14pt;\"> </strong><strong style=\"color: rgb(250, 3, 3); font-size: 18px;\">令和９年２月26日</strong></p><p class=\"ql-indent-1\"><span style=\"font-family: Helvetica, Arial, sans-serif; color: rgb(0, 0, 0); font-size: 10pt;\">※予算の範囲内で実施する補助金のため、予算上限に到達した場合は申請期限より前に終了する可能性があります。</span></p><p class=\"ql-indent-1\"><span style=\"font-family: Helvetica, Arial, sans-serif; color: rgb(0, 0, 0); font-size: 10pt;\"> そのため、改修が完了し、申請書類がご準備できましたら、お早めの申請をお願いします。 </span></p><p class=\"ql-indent-1\">※過年度の<strong style=\"font-size: 16px;\"><u>消費税及び地方消費税に係る仕入控除税額の報告は、</u></strong><strong style=\"font-size: 16px; color: rgb(255, 5, 5);\"><u>令和８年９月30日</u></strong><strong style=\"font-size: 16px;\"><u>が申請期限</u></strong><span style=\"font-size: 12.8px;\">です。</span></p><p><br></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">■問合せ先</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 18px; color: rgb(0, 0, 0);\">東京都マイナンバーカード利活用推進事業事務局</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 18px; color: rgb(0, 0, 0);\">TEL：</span><span style=\"font-size: 18px;\">0120-979-850</span><span style=\"font-size: 18px; color: rgb(0, 0, 0);\">（土日祝日・年末年始を除く９時から17時まで） </span></p><p><br></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\">■参照URL</strong></p><p><strong style=\"font-size: 14pt; color: rgb(68, 114, 196);\"> </strong><span style=\"font-size: 14pt; color: rgb(14, 15, 15);\">東京都</span></p><p class=\"ql-indent-1\"><strong style=\"font-size: 18px;\"><u>医療機関等におけるマイナンバーカード利活用推進事業　特設ホームページ</u></strong></p><p class=\"ql-indent-1\"><a href=\"https://pmh-hojokin2026.metro.tokyo.lg.jp\" rel=\"noopener noreferrer\" target=\"_blank\">https://pmh-hojokin2026.metro.tokyo.lg.jp</a></p><p class=\"ql-indent-1\"><strong style=\"font-size: 18px;\"><u>東京都デジタルサービス局ホームページ</u></strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 18px;\">母子保健オンラインサービス（PMH）</span></p><p class=\"ql-indent-1\"><a href=\"https://www.digitalservice.metro.tokyo.lg.jp/business/2030vision/kodomodx/pmh\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.digitalservice.metro.tokyo.lg.jp/business/2030vision/kodomodx/pmh</a></p><p><br></p><p class=\"ql-indent-1\"><span style=\"font-size: 18.6667px; color: rgb(14, 15, 15);\">厚生労働省</span></p><p class=\"ql-indent-1\"><strong style=\"font-size: 18px;\"><u>社会保険診療報酬支払基金　医療機関向け総合ポータルサイト</u></strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14pt; color: rgb(0, 0, 0);\">医療費助成のオンライン資格確認・マイナ診察券に係る助成金について</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 14pt; color: rgb(0, 0, 0);\">(医療機関等におけるマイナンバーカード利活用推進事業)</span></p><p class=\"ql-indent-1\"><a href=\"https://iryohokenjyoho.service-now.com/csm?id=kb_article_view&amp;sysparm_article=KB0011504\" rel=\"noopener noreferrer\" target=\"_blank\">https://iryohokenjyoho.service-now.com/csm?id=kb_article_view&amp;sysparm_article=KB0011504</a></p><p class=\"ql-indent-1\"><span style=\"font-size: 12.8px;\">問合せ先</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 12.8px;\">オンライン資格確認等コールセンター　0800-080-4583（通話無料）</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 12.8px;\">月曜日～金曜日（祝日を除く）8：00～18：00 土曜日（祝日を除く）8：00～16：00</span></p>",
     "target_number_of_employees": "従業員数の制約なし",
     "request_reception_presence": "有",
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-16",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYffMAH",
@@ -23383,7 +23412,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY7yMAH",
@@ -23413,7 +23442,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY7tMAH",
@@ -23443,7 +23472,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY88MAH",
@@ -23501,7 +23530,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYsSMAX",
@@ -23554,7 +23583,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXqMMAX",
@@ -23609,7 +23638,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY89MAH",
@@ -23639,7 +23668,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYfwMAH",
@@ -23698,7 +23727,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY91MAH",
@@ -23728,7 +23757,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY9BMAX",
@@ -23758,7 +23787,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY1GMAX",
@@ -23791,7 +23820,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXORMA5",
@@ -23819,7 +23848,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY1fMAH",
@@ -23877,7 +23906,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY96MAH",
@@ -23907,7 +23936,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDacWMAT",
@@ -23954,7 +23983,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYuIMAX",
@@ -23984,7 +24013,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYu3MAH",
@@ -24014,7 +24043,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYSKMA5",
@@ -24042,7 +24071,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYuSMAX",
@@ -24072,7 +24101,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXk8MAH",
@@ -24130,7 +24159,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYuhMAH",
@@ -24160,7 +24189,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYviMAH",
@@ -24190,7 +24219,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYucMAH",
@@ -24220,7 +24249,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYumMAH",
@@ -24250,7 +24279,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYvnMAH",
@@ -24280,7 +24309,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYurMAH",
@@ -24310,7 +24339,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYUXMA5",
@@ -24350,7 +24379,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYvRMAX",
@@ -24390,7 +24419,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY1pMAH",
@@ -24428,7 +24457,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY1uMAH",
@@ -24486,7 +24515,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYvXMAX",
@@ -24545,7 +24574,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYVzMAP",
@@ -24601,7 +24630,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW0MAP",
@@ -24659,7 +24688,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW1MAP",
@@ -24717,7 +24746,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW4MAP",
@@ -24745,7 +24774,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY72MAH",
@@ -24774,7 +24803,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDbz0MAD",
@@ -24811,7 +24840,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDZz6MAH",
@@ -24839,7 +24868,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYuXMAX",
@@ -24869,7 +24898,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY8DMAX",
@@ -24899,7 +24928,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXoBMAX",
@@ -24958,7 +24987,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYCnMAP",
@@ -25016,7 +25045,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY6cMAH",
@@ -25074,7 +25103,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXFjMAP",
@@ -25102,7 +25131,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXENMA5",
@@ -25130,7 +25159,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2026-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYCrMAP",
@@ -25181,7 +25210,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY6dMAH",
@@ -25211,7 +25240,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDOsKMAX",
@@ -25239,7 +25268,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY2OMAX",
@@ -25297,7 +25326,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY9gMAH",
@@ -25326,7 +25355,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W2x000003QZLqEAO",
@@ -25354,7 +25383,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDK7KMAX",
@@ -25412,7 +25441,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYCpMAP",
@@ -25527,7 +25556,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYW9MAP",
@@ -25555,7 +25584,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYWAMA5",
@@ -25583,7 +25612,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYWBMA5",
@@ -25611,7 +25640,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXFfMAP",
@@ -25669,7 +25698,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXFgMAP",
@@ -25727,7 +25756,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXFhMAP",
@@ -25756,7 +25785,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXFiMAP",
@@ -25814,7 +25843,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY1zMAH",
@@ -25872,7 +25901,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ20000087jeOMAQ",
@@ -25901,7 +25930,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDRArMAP",
@@ -25930,7 +25959,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdtHMAT",
@@ -25971,7 +26000,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-08-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXjzMAH",
@@ -26029,7 +26058,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003CWvFUAW",
@@ -26088,7 +26117,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-09-17",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003poQrUAI",
@@ -26205,7 +26234,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-06",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004CHdtUAG",
@@ -26264,7 +26293,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-11-13",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ00000458U5UAI",
@@ -26292,7 +26321,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYefMAH",
@@ -26321,7 +26350,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-12-04",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYk5MAH",
@@ -26379,7 +26408,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-11",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W2x000005iqyXEAQ",
@@ -26408,7 +26437,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdL9MAL",
@@ -26437,7 +26466,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-23",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003DRDZUA4",
@@ -26524,7 +26553,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-14",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000004MP0fUAG",
@@ -26582,7 +26611,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-12-04",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDaTOMA1",
@@ -26611,7 +26640,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDbosMAD",
@@ -26640,7 +26669,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2027-06-01",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYimMAH",
@@ -26699,7 +26728,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003n4bqUAA",
@@ -26728,7 +26757,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-14",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY8hMAH",
@@ -26816,7 +26845,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDOrTMAX",
@@ -26874,7 +26903,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdtMMAT",
@@ -26933,7 +26962,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-08-13",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDdufMAD",
@@ -27832,7 +27861,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-03",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDeSyMAL",
@@ -27891,7 +27920,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDeSxMAL",
@@ -27950,7 +27979,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2028-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDeSvMAL",
@@ -28009,7 +28038,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDeSwMAL",
@@ -28068,7 +28097,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2028-03-31",
     "first_seen": "2026-10-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W5h00000UaiqSEAR",
@@ -28126,7 +28155,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ20000088TQ4MAM",
@@ -28185,7 +28214,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2028-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDY24MAH",
@@ -28216,7 +28245,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYCsMAP",
@@ -28245,7 +28274,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W5h00000UbQnXEAV",
@@ -28302,7 +28331,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDUvzMAH",
@@ -28361,7 +28390,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2029-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDVxKMAX",
@@ -28420,7 +28449,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2029-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYk9MAH",
@@ -28479,7 +28508,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYkBMAX",
@@ -28538,7 +28567,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDNhQMAX",
@@ -28655,7 +28684,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDXK4MAP",
@@ -28684,7 +28713,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W5h00000UbQnSEAV",
@@ -28742,7 +28771,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ2000000pejTMAQ",
@@ -28771,7 +28800,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDNiaMAH",
@@ -28830,7 +28859,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2029-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDYkAMAX",
@@ -28889,7 +28918,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W5h00000GMgXBEA1",
@@ -28944,7 +28973,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W5h00000UbU66EAF",
@@ -28999,7 +29028,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ2000000qhOQMAY",
@@ -29054,7 +29083,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDQEJMA5",
@@ -29109,7 +29138,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2032-10-29",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W2x000007Cos5EAC",
@@ -29167,7 +29196,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2032-12-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003kp5pUAA",
@@ -29196,7 +29225,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-08",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003kpQnUAI",
@@ -29225,7 +29254,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-08",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WfQ000003kpc5UAA",
@@ -29254,7 +29283,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-10-08",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0WJ200000CDeTtMAL",
@@ -29283,7 +29312,7 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": null,
     "first_seen": "2026-09-01",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "id": "jgrants-a0W2x000007CrSAEA0",
@@ -29312,6 +29341,6 @@
     "is_enable_multiple_request": true,
     "project_end_deadline": "2124-03-31",
     "first_seen": "2026-07-10",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   }
 ]
