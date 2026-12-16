@@ -17947,35 +17947,6 @@
     "last_updated": "2026-12-16"
   },
   {
-    "id": "jgrants-a0WfQ000003qLZhUAM",
-    "source": "jgrants",
-    "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
-    "organization": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
-    "catch_phrase": null,
-    "summary": null,
-    "amount_max": null,
-    "amount_text": "不明",
-    "subsidy_rate": null,
-    "deadline": "2026-12-16",
-    "start_date": "2026-11-16",
-    "target_industries": [
-      "学術研究",
-      "専門・技術サービス業"
-    ],
-    "target_area": "全国",
-    "category": null,
-    "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM",
-    "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM",
-    "status": "closing_soon",
-    "detail_html": "<p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「</span><span style=\"font-size: 16px;\">ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）</span><span style=\"font-size: 16px;\">」の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/CD2_100456.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/CD2_100456.html</a></p>",
-    "target_number_of_employees": "従業員数の制約なし",
-    "request_reception_presence": "有",
-    "is_enable_multiple_request": true,
-    "project_end_deadline": null,
-    "first_seen": "2026-11-17",
-    "last_updated": "2026-12-16"
-  },
-  {
     "id": "jgrants-a0WJ200000CDX1KMAX",
     "source": "jgrants",
     "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
@@ -19290,6 +19261,35 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": null,
     "first_seen": "2026-11-24",
+    "last_updated": "2026-12-16"
+  },
+  {
+    "id": "jgrants-a0WfQ000003qLZhUAM",
+    "source": "jgrants",
+    "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
+    "organization": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
+    "catch_phrase": null,
+    "summary": null,
+    "amount_max": null,
+    "amount_text": "不明",
+    "subsidy_rate": null,
+    "deadline": "2026-12-28",
+    "start_date": "2026-11-16",
+    "target_industries": [
+      "学術研究",
+      "専門・技術サービス業"
+    ],
+    "target_area": "全国",
+    "category": null,
+    "official_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM",
+    "detail_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM",
+    "status": "closing_soon",
+    "detail_html": "<p><span style=\"font-size: 16px;\">■更新情報​</span></p><p><span style=\"font-size: 16px;\">2026年12月16日：【期間延長】提案書類の提出期限を2026年12月28日正午まで延長しました。</span></p><p><br></p><p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/CD2_100456.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/CD2_100456.html</a></p>",
+    "target_number_of_employees": "従業員数の制約なし",
+    "request_reception_presence": "有",
+    "is_enable_multiple_request": true,
+    "project_end_deadline": null,
+    "first_seen": "2026-11-17",
     "last_updated": "2026-12-16"
   },
   {
@@ -22757,7 +22757,7 @@
     "is_enable_multiple_request": false,
     "project_end_deadline": "2027-03-31",
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-16"
   },
   {
     "id": "jgrants-a0WfQ000004REW1UAO",
