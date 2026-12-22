@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{# v2.7 まとめページの一覧(都道府県別・目的別) #}
+
+{% block title %}{{ hub_index.title }} | 補助金レーダー{% endblock %}
+{% block description %}{{ hub_index.lead }}{% endblock %}
+
+{% block content %}
+
+<p class="breadcrumbs">
+  <a href="{{ base_path }}index.html">トップ</a> &gt; {{ hub_index.crumbs[-1][0] }}
+</p>
+
+<h1 class="detail-title">{{ hub_index.title }}</h1>
+<p>{{ hub_index.lead }}</p>
+
+<div class="links-grid hub-index-grid">
+  {% for p in hub_index.pages %}
+    <a href="{{ base_path }}{{ p.path }}">{{ p.label }}({{ p['items']|length }}件)</a>
+  {% endfor %}
+</div>
+
+{% endblock %}

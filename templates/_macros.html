@@ -14,24 +14,30 @@
 {%- endif -%}
 {% endmacro %}
 
+{# v2.7: generate_site.py の ADSENSE_SLOT_IDS にIDがある枠だけ広告ユニットを出す。
+   IDがない枠は何も出力しない（「広告スペース」の仮表示は出さない）。 #}
 {% macro ad_slot(slot_id) %}
+{%- if adsense_client and adsense_slot_ids and adsense_slot_ids.get(slot_id) %}
 <div class="ad-slot-wrap">
   <span class="ad-label">広告</span>
-  <div class="ad-slot" id="{{ slot_id }}">
-    <!-- ここにAdSense等の広告タグを挿入する（挿入時は下のplaceholderのpタグを削除） -->
-    <p class="ad-slot-placeholder">広告スペース</p>
-  </div>
+  <ins class="adsbygoogle" id="{{ slot_id }}" style="display:block"
+       data-ad-client="{{ adsense_client }}"
+       data-ad-slot="{{ adsense_slot_ids.get(slot_id) }}"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
+{%- endif %}
 {% endmacro %}
 
 {% macro purpose_chip(keyword, extra=false) %}
 <button type="button" class="chip{% if extra %} chip-extra{% endif %}" data-keyword="{{ keyword }}" aria-pressed="false"{% if extra %} hidden{% endif %}>{{ keyword }}</button>
 {% endmacro %}
 
-{% macro affiliate_box(affiliate) %}
+{% macro affiliate_box(affiliate, page_type='detail', label='[PR] この補助金と相性の良いサービス') %}
 <div class="affiliate-box">
-  <span class="affiliate-label">[PR] この補助金と相性の良いサービス</span>
-  <a class="affiliate-link" href="{{ affiliate.url }}" target="_blank" rel="noopener noreferrer nofollow sponsored">{{ affiliate.name }}</a>
+  <span class="affiliate-label">{{ label }}</span>
+  <a class="affiliate-link" href="{{ affiliate.url }}" target="_blank" rel="noopener noreferrer nofollow sponsored" data-offer="{{ affiliate.name }}" data-page-type="{{ page_type }}">{{ affiliate.name }}</a>
 </div>
 {% endmacro %}
 

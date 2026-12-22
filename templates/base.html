@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% block title %}補助金レーダー{% endblock %}</title>
+{% if robots_noindex %}<meta name="robots" content="noindex,follow">
+{% endif %}<title>{% block title %}補助金レーダー{% endblock %}</title>
 <meta name="description" content="{% block description %}中小企業・個人事業主向けの補助金・助成金情報を締切順に自動収集して掲載します。{% endblock %}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{% block og_title %}{{ self.title() }}{% endblock %}">
@@ -23,7 +24,8 @@ gtag('config', '{{ ga4_id }}');
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense_client_id }}"
      crossorigin="anonymous"></script>
 {% endif %}
-{% block head_extra %}{% endblock %}
+{% for block in jsonld_blocks or [] %}<script type="application/ld+json">{{ block | safe }}</script>
+{% endfor %}{% block head_extra %}{% endblock %}
 </head>
 <body>
 <header class="site-header">
@@ -40,10 +42,21 @@ gtag('config', '{{ ga4_id }}');
 <footer class="site-footer">
   <div class="container">
     <p>本サイトは公開情報の整理であり、正確性を保証しません。申請前に必ず公式ページをご確認ください。</p>
-    <p><a href="{{ base_path }}privacy-policy.html">プライバシーポリシー</a> / <a href="{{ base_path }}about.html">運営者情報</a> / <a href="{{ base_path }}guide/index.html">ガイド</a> / <a href="{{ base_path }}stats.html">統計</a></p>
+    <p><a href="{{ base_path }}privacy-policy.html">プライバシーポリシー</a> / <a href="{{ base_path }}about.html">運営者情報</a> / <a href="{{ base_path }}guide/index.html">ガイド</a> / <a href="{{ base_path }}stats.html">統計</a> / <a href="{{ base_path }}area/index.html">都道府県別</a> / <a href="{{ base_path }}purpose/index.html">目的別</a></p>
     <p>&copy; 補助金レーダー</p>
   </div>
 </footer>
 {% block scripts %}{% endblock %}
+{% if ga4_id %}
+<script>
+// v2.7: アフィリエイトリンクのクリックをGA4に送る
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[data-offer]') : null;
+  if (a && typeof gtag === 'function') {
+    gtag('event', 'affiliate_click', {offer_name: a.getAttribute('data-offer'), page_type: a.getAttribute('data-page-type')});
+  }
+});
+</script>
+{% endif %}
 </body>
 </html>

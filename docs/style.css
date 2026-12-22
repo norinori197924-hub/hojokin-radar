@@ -745,3 +745,28 @@ footer.site-footer p {
     flex: 1 1 auto;
   }
 }
+
+/* v2.7 まとめページ */
+.hub-entry-links {
+  margin: 12px 0 20px;
+}
+
+.hub-summary {
+  margin-bottom: 16px;
+}
+
+.hub-index-grid {
+  margin: 16px 0 24px;
+}
+
+.closed-notice {
+  background: var(--tag-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 10px 0 14px;
+}
+
+.closed-notice p {
+  margin: 4px 0;
+}

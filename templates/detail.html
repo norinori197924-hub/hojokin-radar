@@ -8,7 +8,7 @@
 
 <p class="breadcrumbs">
   <a href="{{ base_path }}index.html">トップ</a>
-  {% if item.category %} &gt; {{ item.category }}{% endif %}
+  {% if hub_link %} &gt; <a href="{{ base_path }}{{ hub_link[1] }}">{{ hub_link[0] }}</a>{% endif %}
   &gt; {{ item.title }}
 </p>
 
@@ -17,6 +17,17 @@
 <div class="detail-header">
   <h1 class="detail-title">{{ item.title }}</h1>
   <p>{{ macros.status_badge(item) }}</p>
+
+  {% if item.status == 'closed' %}
+    <div class="closed-notice">
+      <p>この補助金の募集は終了しています。</p>
+      {% if hub_link %}
+        <p><a href="{{ base_path }}{{ hub_link[1] }}">{{ hub_link[0] }}で募集中の補助金を見る &rarr;</a></p>
+      {% else %}
+        <p><a href="{{ base_path }}area/index.html">都道府県別に募集中の補助金を見る &rarr;</a></p>
+      {% endif %}
+    </div>
+  {% endif %}
 
   {% if positioning_text %}
     <div class="positioning-box">

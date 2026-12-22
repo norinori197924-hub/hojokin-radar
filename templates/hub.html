@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% import "_macros.html" as macros %}
+{# v2.7 まとめページ(都道府県別・全国・目的別・締切が近い・新着)。文章は集計値の定型文のみ。 #}
+
+{% block title %}{{ page.title }} | 補助金レーダー{% endblock %}
+{% block description %}{{ page.summary.sentences|join("") }}{% endblock %}
+
+{% block content %}
+
+<p class="breadcrumbs">
+  {% for name, path in page.crumbs %}
+    {% if not loop.first %} &gt; {% endif %}
+    {% if path is not none %}<a href="{{ base_path }}{{ path if path else 'index.html' }}">{{ name }}</a>{% else %}{{ name }}{% endif %}
+  {% endfor %}
+</p>
+
+<h1 class="detail-title">{{ page.heading }}</h1>
+
+<div class="stats-insights hub-summary">
+  {% for line in page.summary.sentences %}
+    <p>{{ line }}</p>
+  {% endfor %}
+  {% if page.summary.amount %}
+    <p>補助上限額の中央値は{{ page.summary.amount.median_text }}です(上限額が分かる{{ page.summary.amount.sample_count }}件の集計)。</p>
+  {% endif %}
+  {% if page.summary.top_industries %}
+    <p>対象業種を絞った補助金({{ page.summary.industry_targeted_count }}件)で多い業種:
+      {% for name, count in page.summary.top_industries %}{{ name }}({{ count }}件){% if not loop.last %}、{% endif %}{% endfor %}</p>
+  {% endif %}
+  {% if page.note %}
+    <p class="empty-note">{{ page.note }}</p>
+  {% endif %}
+</div>
+
+{{ macros.ad_slot('ad-slot-hub-top') }}
+
+<div class="card-list">
+  {% for item in page['items'] %}
+    {{ macros.subsidy_card(item, base_path) }}
+  {% endfor %}
+</div>
+
+{% if affiliate %}
+  {{ macros.affiliate_box(affiliate, page_type='hub', label='[PR] この目的の補助金と相性の良いサービス') }}
+{% endif %}
+
+{{ macros.ad_slot('ad-slot-hub-bottom') }}
+
+<h2 class="section-title">ほかの探し方</h2>
+<div class="links-grid">
+  {% for name, path in page.related %}
+    <a href="{{ base_path }}{{ path }}">{{ name }}</a>
+  {% endfor %}
+  <a href="{{ base_path }}index.html">キーワードで検索する</a>
+</div>
+
+{% endblock %}

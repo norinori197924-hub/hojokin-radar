@@ -7,6 +7,7 @@ import shutil
 from collections import Counter
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
 
 import nh3
 from jinja2 import Environment, FileSystemLoader
@@ -578,6 +579,258 @@ def compute_days_left(deadline_str, today):
     return (deadline - today).days
 
 
+# --- v2.7 まとめページ自動生成・検索エンジン向けの土台整備 -----------------
+# 文章はすべて実データの集計値を定型文に当てはめて作る(AI生成なし)。
+
+# 将来の独自ドメイン移行に備え、sitemap.xml・JSON-LDの絶対URLの基点を定数で持つ。
+SITE_BASE_URL = "https://norinori197924-hub.github.io/hojokin-radar/"
+
+# 広告枠名 → AdSenseの広告ユニットID(data-ad-slot)。値がない枠は何も出力しない
+# (「広告スペース」の仮表示は出さない)。広告ユニット作成後にIDを入れる。
+ADSENSE_SLOT_IDS = {}
+
+# まとめページ(都道府県別・目的別)を検索結果に出す最小件数。未満はnoindex。
+HUB_NOINDEX_MIN = 3
+CLOSING_SOON_DAYS = 14
+NEW_PAGE_DAYS = 30
+
+# JIS都道府県コード + ローマ字。URLを固定するため、データの有無にかかわらず47件すべて生成する。
+PREFECTURE_SLUGS = {
+    "北海道": "01-hokkaido", "青森県": "02-aomori", "岩手県": "03-iwate", "宮城県": "04-miyagi",
+    "秋田県": "05-akita", "山形県": "06-yamagata", "福島県": "07-fukushima", "茨城県": "08-ibaraki",
+    "栃木県": "09-tochigi", "群馬県": "10-gunma", "埼玉県": "11-saitama", "千葉県": "12-chiba",
+    "東京都": "13-tokyo", "神奈川県": "14-kanagawa", "新潟県": "15-niigata", "富山県": "16-toyama",
+    "石川県": "17-ishikawa", "福井県": "18-fukui", "山梨県": "19-yamanashi", "長野県": "20-nagano",
+    "岐阜県": "21-gifu", "静岡県": "22-shizuoka", "愛知県": "23-aichi", "三重県": "24-mie",
+    "滋賀県": "25-shiga", "京都府": "26-kyoto", "大阪府": "27-osaka", "兵庫県": "28-hyogo",
+    "奈良県": "29-nara", "和歌山県": "30-wakayama", "鳥取県": "31-tottori", "島根県": "32-shimane",
+    "岡山県": "33-okayama", "広島県": "34-hiroshima", "山口県": "35-yamaguchi", "徳島県": "36-tokushima",
+    "香川県": "37-kagawa", "愛媛県": "38-ehime", "高知県": "39-kochi", "福岡県": "40-fukuoka",
+    "佐賀県": "41-saga", "長崎県": "42-nagasaki", "熊本県": "43-kumamoto", "大分県": "44-oita",
+    "宮崎県": "45-miyazaki", "鹿児島県": "46-kagoshima", "沖縄県": "47-okinawa",
+}
+NATIONAL_SLUG = "national"
+
+# 目的別ページの対象語(PURPOSE_KEYWORDS から汎用語 PURPOSE_KEYWORDS_EXCLUDED を除いたもの)のスラッグ。
+PURPOSE_SLUGS = {
+    "創業": "sogyo", "小規模": "shokibo", "スタートアップ": "startup", "事業承継": "jigyo-shokei",
+    "DX": "dx", "IT": "it", "ものづくり": "monozukuri",
+    "省エネ": "shoene", "脱炭素": "datsutanso", "環境": "kankyo",
+    "観光": "kanko", "農業": "nogyo", "海外展開": "kaigai-tenkai",
+    "人材": "jinzai", "女性": "josei", "賃上げ": "chinage",
+}
+
+# 目的ページに出すアフィリエイト案件(AFFILIATE_OFFERS の name)。ここにない目的は表示しない。
+PURPOSE_AFFILIATE = {
+    "DX": "ホームページDX(HPDX)",
+    "IT": "ホームページDX(HPDX)",
+    "小規模": "URUMAP営業代行",
+}
+
+
+def is_national(item):
+    return item.get("target_area_display") == "全国"
+
+
+def item_prefectures(item):
+    """全国対象でない補助金の対象都道府県(行政区画順)。全国対象・不明は空リスト。"""
+    if is_national(item):
+        return []
+    tokens = {p.strip() for p in (item.get("target_area") or "").split("/") if p.strip()}
+    return [p for p in PREFECTURE_ORDER if p in tokens]
+
+
+def purpose_haystack(item):
+    # build_purpose_keywords と同じ判定対象(タイトル・キャッチコピー・要約)
+    parts = [item.get("title"), item.get("catch_phrase"), item.get("summary")]
+    return " ".join(p for p in parts if p).lower()
+
+
+def area_page_path(pref):
+    return f"area/{PREFECTURE_SLUGS[pref]}.html"
+
+
+def hub_area_link_for(item):
+    """詳細ページから戻るまとめページ(パンくず・募集終了時の案内に使う)。
+    (表示名, サイト基点からのパス)。都道府県が1つに定まらない場合はNone。"""
+    if is_national(item):
+        return ("全国", f"area/{NATIONAL_SLUG}.html")
+    prefs = item_prefectures(item)
+    if len(prefs) == 1:
+        return (prefs[0], area_page_path(prefs[0]))
+    return None
+
+
+def build_hub_summary(items, today, lead):
+    """まとめページの集計ボックス。数字が0の項目は文に含めない(推測で補完しない)。"""
+    total = len(items)
+    soon = sum(
+        1 for i in items
+        if i.get("days_left") is not None and 0 <= i["days_left"] <= CLOSING_SOON_DAYS
+    )
+    sentences = []
+    if total:
+        sentences.append(f"{lead}は{total}件です。")
+        if soon:
+            sentences.append(f"うち{soon}件は{CLOSING_SOON_DAYS}日以内に締切を迎えます。")
+    else:
+        sentences.append("現在、該当する募集中の補助金はありません。")
+    industry_pairs, targeted_count, _ = compute_industry_distribution(items)
+    return {
+        "total": total,
+        "soon": soon,
+        "sentences": sentences,
+        "amount": compute_amount_stats(items),
+        "top_industries": industry_pairs[:3] if targeted_count else [],
+        "industry_targeted_count": targeted_count,
+    }
+
+
+def jsonld_script(data):
+    """<script type="application/ld+json"> の中身。</script> を閉じさせないよう < をエスケープする。"""
+    text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    return text.replace("<", "\\u003c")
+
+
+def breadcrumb_jsonld(crumbs):
+    """crumbs: [(表示名, サイト基点からのパス or None)]。最後の要素は現在ページ。"""
+    elements = []
+    for pos, (name, path) in enumerate(crumbs, start=1):
+        el = {"@type": "ListItem", "position": pos, "name": name}
+        if path is not None:
+            el["item"] = SITE_BASE_URL + path
+        elements.append(el)
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": elements}
+
+
+def itemlist_jsonld(items):
+    return {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "numberOfItems": len(items),
+        "itemListElement": [
+            {"@type": "ListItem", "position": pos, "url": f"{SITE_BASE_URL}s/{i['id']}.html", "name": i["title"]}
+            for pos, i in enumerate(items, start=1)
+        ],
+    }
+
+
+def build_hub_pages(visible_items, today):
+    """まとめページ(都道府県47+全国+目的別+締切が近い+新着)の定義を作る。
+    各要素: path, base_path, title, heading, items, summary, noindex, crumbs, related, affiliate_name, kind"""
+    pages = []
+    national_items = [i for i in visible_items if is_national(i)]
+    area_index_crumb = ("都道府県別", "area/index.html")
+
+    for pref in PREFECTURE_ORDER:
+        items = [i for i in visible_items if pref in item_prefectures(i)]
+        pages.append({
+            "kind": "area",
+            "label": pref,
+            "path": area_page_path(pref),
+            "base_path": "../",
+            "title": f"{pref}の補助金・助成金一覧(募集中)",
+            "heading": f"{pref}の補助金・助成金一覧(募集中)",
+            "items": items,
+            "summary": build_hub_summary(items, today, f"{pref}を対象とする募集中の補助金・助成金"),
+            "noindex": len(items) < HUB_NOINDEX_MIN,
+            "crumbs": [("トップ", ""), area_index_crumb, (pref, None)],
+            "related": [
+                (f"全国対象の補助金({len(national_items)}件)", f"area/{NATIONAL_SLUG}.html"),
+                ("都道府県一覧", "area/index.html"),
+            ],
+            "note": "全国を対象とする補助金はこのページには含めず、全国対象のページにまとめています。",
+            "affiliate_name": None,
+        })
+
+    pages.append({
+        "kind": "area",
+        "label": "全国",
+        "path": f"area/{NATIONAL_SLUG}.html",
+        "base_path": "../",
+        "title": "全国対象の補助金・助成金一覧(募集中)",
+        "heading": "全国対象の補助金・助成金一覧(募集中)",
+        "items": national_items,
+        "summary": build_hub_summary(national_items, today, "全国の事業者を対象とする募集中の補助金・助成金"),
+        "noindex": len(national_items) < HUB_NOINDEX_MIN,
+        "crumbs": [("トップ", ""), area_index_crumb, ("全国", None)],
+        "related": [("都道府県一覧", "area/index.html")],
+        "note": None,
+        "affiliate_name": None,
+    })
+
+    for kw, slug in PURPOSE_SLUGS.items():
+        items = [i for i in visible_items if kw.lower() in purpose_haystack(i)]
+        pages.append({
+            "kind": "purpose",
+            "label": kw,
+            "path": f"purpose/{slug}.html",
+            "base_path": "../",
+            "title": f"「{kw}」に関する補助金・助成金一覧(募集中)",
+            "heading": f"「{kw}」に関する補助金・助成金一覧(募集中)",
+            "items": items,
+            "summary": build_hub_summary(items, today, f"補助金名・概要に「{kw}」を含む募集中の補助金・助成金"),
+            "noindex": len(items) < HUB_NOINDEX_MIN,
+            "crumbs": [("トップ", ""), ("目的別", "purpose/index.html"), (kw, None)],
+            "related": [("目的一覧", "purpose/index.html"), ("都道府県一覧", "area/index.html")],
+            "note": None,
+            "affiliate_name": PURPOSE_AFFILIATE.get(kw),
+        })
+
+    soon_items = [
+        i for i in visible_items
+        if i.get("days_left") is not None and 0 <= i["days_left"] <= CLOSING_SOON_DAYS
+    ]
+    pages.append({
+        "kind": "closing",
+        "label": "締切が近い補助金",
+        "path": "closing-soon.html",
+        "base_path": "",
+        "title": f"締切が近い補助金・助成金({CLOSING_SOON_DAYS}日以内)",
+        "heading": f"締切が近い補助金・助成金({CLOSING_SOON_DAYS}日以内)",
+        "items": soon_items,
+        "summary": build_hub_summary(soon_items, today, f"締切まで{CLOSING_SOON_DAYS}日以内(本日締切を含む)の補助金・助成金"),
+        "noindex": len(soon_items) == 0,
+        "crumbs": [("トップ", ""), ("締切が近い補助金", None)],
+        "related": [("新着の補助金", "new.html"), ("都道府県一覧", "area/index.html")],
+        "note": None,
+        "affiliate_name": None,
+    })
+
+    new_items = [
+        i for i in visible_items
+        if i.get("first_seen")
+        and (today - datetime.strptime(i["first_seen"], "%Y-%m-%d").date()).days <= NEW_PAGE_DAYS
+    ]
+    new_items = sorted(new_items, key=lambda i: i["first_seen"], reverse=True)
+    pages.append({
+        "kind": "new",
+        "label": "新着の補助金",
+        "path": "new.html",
+        "base_path": "",
+        "title": f"新着の補助金・助成金(直近{NEW_PAGE_DAYS}日)",
+        "heading": f"新着の補助金・助成金(直近{NEW_PAGE_DAYS}日)",
+        "items": new_items,
+        "summary": build_hub_summary(new_items, today, f"直近{NEW_PAGE_DAYS}日に本サイトへ初めて掲載した募集中の補助金・助成金"),
+        "noindex": len(new_items) == 0,
+        "crumbs": [("トップ", ""), ("新着の補助金", None)],
+        "related": [("締切が近い補助金", "closing-soon.html"), ("都道府県一覧", "area/index.html")],
+        "note": None,
+        "affiliate_name": None,
+    })
+    return pages
+
+
+def build_sitemap(entries):
+    """entries: [(サイト基点からのパス, lastmod YYYY-MM-DD)]"""
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for path, lastmod in entries:
+        lines.append(f"  <url><loc>{xml_escape(SITE_BASE_URL + path)}</loc><lastmod>{lastmod}</lastmod></url>")
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
+
+
 def main():
     today = datetime.now(JST).date()
     generated_at = datetime.now(JST).strftime("%Y-%m-%d %H:%M JST")
@@ -608,6 +861,9 @@ def main():
     purpose_keywords = build_purpose_keywords(all_items)
 
     env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=True)
+    # v2.7: _macros.html の ad_slot から参照する(importしたマクロからも見えるようglobalsに置く)
+    env.globals["adsense_slot_ids"] = ADSENSE_SLOT_IDS
+    env.globals["adsense_client"] = adsense_client_id
 
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     (DOCS_DIR / "s").mkdir(parents=True, exist_ok=True)
@@ -673,6 +929,12 @@ def main():
         detail_body_html = truncate_detail_html(detail_body_html)
         positioning_text = build_positioning_text(item)
         affiliate = select_affiliate(item)
+        # v2.7: 地域のまとめページへの導線・パンくずJSON-LD・募集終了ページのnoindex
+        hub_link = hub_area_link_for(item)
+        crumbs = [("トップ", "")]
+        if hub_link:
+            crumbs.append(hub_link)
+        crumbs.append((item["title"], None))
         detail_page_html = detail_tmpl.render(
             base_path="../",
             generated_at=generated_at,
@@ -682,10 +944,80 @@ def main():
             detail_body_html=detail_body_html,
             positioning_text=positioning_text,
             affiliate=affiliate,
+            hub_link=hub_link,
+            robots_noindex=item.get("status") == "closed",
+            jsonld_blocks=[jsonld_script(breadcrumb_jsonld(crumbs))],
         )
         (DOCS_DIR / "s" / f"{item['id']}.html").write_text(detail_page_html, encoding="utf-8")
 
+    # --- v2.7 まとめページ -------------------------------------------------
+    offers_by_name = {o["name"]: o for o in AFFILIATE_OFFERS}
+    hub_pages = build_hub_pages(all_items, today)
+    (DOCS_DIR / "area").mkdir(parents=True, exist_ok=True)
+    (DOCS_DIR / "purpose").mkdir(parents=True, exist_ok=True)
+    hub_tmpl = env.get_template("hub.html")
+    for page in hub_pages:
+        hub_html = hub_tmpl.render(
+            base_path=page["base_path"],
+            generated_at=generated_at,
+            ga4_id=ga4_id,
+            adsense_client_id=adsense_client_id,
+            page=page,
+            affiliate=offers_by_name.get(page["affiliate_name"]) if page["affiliate_name"] else None,
+            robots_noindex=page["noindex"],
+            jsonld_blocks=[
+                jsonld_script(breadcrumb_jsonld(page["crumbs"])),
+                jsonld_script(itemlist_jsonld(page["items"])),
+            ],
+        )
+        (DOCS_DIR / page["path"]).write_text(hub_html, encoding="utf-8")
+
+    hub_index_tmpl = env.get_template("hub_index.html")
+    area_pages = [p for p in hub_pages if p["kind"] == "area"]
+    purpose_pages = [p for p in hub_pages if p["kind"] == "purpose"]
+    hub_indexes = [
+        {
+            "path": "area/index.html",
+            "title": "都道府県別の補助金・助成金",
+            "lead": "都道府県ごとに、その都道府県を対象とする募集中の補助金・助成金をまとめています。全国を対象とする補助金は「全国」のページにあります。",
+            "pages": area_pages,
+            "crumbs": [("トップ", ""), ("都道府県別", None)],
+        },
+        {
+            "path": "purpose/index.html",
+            "title": "目的別の補助金・助成金",
+            "lead": "補助金名・概要に含まれる語で、募集中の補助金・助成金をまとめています。",
+            "pages": purpose_pages,
+            "crumbs": [("トップ", ""), ("目的別", None)],
+        },
+    ]
+    for hub_index in hub_indexes:
+        hub_index_html = hub_index_tmpl.render(
+            base_path="../",
+            generated_at=generated_at,
+            ga4_id=ga4_id,
+            adsense_client_id=adsense_client_id,
+            hub_index=hub_index,
+            jsonld_blocks=[jsonld_script(breadcrumb_jsonld(hub_index["crumbs"]))],
+        )
+        (DOCS_DIR / hub_index["path"]).write_text(hub_index_html, encoding="utf-8")
+
+    # --- v2.7 sitemap.xml(noindexのページ・募集終了の詳細ページは含めない) ---
+    today_str = today.isoformat()
+    sitemap_entries = [("", today_str), ("stats.html", today_str)]
+    sitemap_entries += [(name, today_str) for name in (
+        "guide/index.html", "guide/rejection-reasons.html", "guide/application-flow.html",
+        "guide/cautions.html", "privacy-policy.html", "about.html",
+        "area/index.html", "purpose/index.html",
+    )]
+    sitemap_entries += [(p["path"], today_str) for p in hub_pages if not p["noindex"]]
+    sitemap_entries += [
+        (f"s/{i['id']}.html", i.get("last_updated") or today_str) for i in all_items
+    ]
+    (DOCS_DIR / "sitemap.xml").write_text(build_sitemap(sitemap_entries), encoding="utf-8")
+
     print(f"Generated index.html and {len(items)} detail pages in {DOCS_DIR}")
+    print(f"  hub pages: {len(hub_pages)} (indexable: {sum(1 for p in hub_pages if not p['noindex'])}), sitemap urls: {len(sitemap_entries)}")
     print(f"  shown on index: {len(all_items)}, new (last {NEW_ITEM_WINDOW_DAYS} days): {sum(1 for i in all_items if i['is_new'])}")
 
 
